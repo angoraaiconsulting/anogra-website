@@ -2,27 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://angoraaiconsulting.com/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://angoraaiconsulting.com/margin-map.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <loc>https://angoraaiconsulting.com/how-it-works.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://angoraaiconsulting.com/book.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://angoraaiconsulting.com/checklist.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
     <loc>https://angoraaiconsulting.com/philosophy.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://angoraaiconsulting.com/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://angoraaiconsulting.com/test.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
   </url>
 </urlset>
