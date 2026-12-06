@@ -3,29 +3,37 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>The 5-Part AI Strategy Test | Angora AI Consulting</title>
-<meta name="description" content="Five questions show whether your firm's AI strategy is real. Two minutes, free, scored on the page. No email needed.">
+<meta name="description" content="Five questions show whether your firm has a written plan and a human check. Two minutes, free, scored on the page. No email needed.">
 <link rel="canonical" href="https://angoraaiconsulting.com/test.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Angora AI Consulting">
 <meta property="og:title" content="The 5-Part AI Strategy Test | Angora AI Consulting">
-<meta property="og:description" content="Five questions. Two minutes. See whether your firm's AI use rests on a written plan, or on habit.">
+<meta property="og:description" content="Five questions show whether your firm has a written plan and a human check. Two minutes, free, scored on the page. No email needed.">
 <meta property="og:url" content="https://angoraaiconsulting.com/test.html">
 <meta property="og:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="535">
+<meta property="og:image:alt" content="Angora AI Consulting logo">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The 5-Part AI Strategy Test | Angora AI Consulting">
+<meta name="twitter:description" content="Five questions show whether your firm has a written plan and a human check. Two minutes, free, scored on the page. No email needed.">
 <meta name="twitter:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
+<meta name="twitter:image:alt" content="Angora AI Consulting logo">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "The 5-Part AI Strategy Test",
-  "description": "Five questions. Two minutes. See whether your firm's AI use rests on a written plan, or on habit.",
+  "description": "Five questions show whether your firm has a written plan and a human check. Two minutes, free, scored on the page. No email needed.",
   "url": "https://angoraaiconsulting.com/test.html"
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
     --navy:#0B2545; --navy-deep:#071A33; --navy-hover:#133560;
@@ -134,38 +142,51 @@
     .result { padding:24px; }
     .result-score { font-size:1.6rem; }
   }
+
+  .skip-link { position:absolute; left:-9999px; top:0; z-index:60; background:#fff; color:var(--navy); padding:10px 16px; font-weight:700; }
+  .skip-link:focus { left:16px; top:16px; }
+  a:focus-visible, button:focus-visible { outline:3px solid var(--gold-dark); outline-offset:3px; }
+  .brand-lockup { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .brand-name { font-weight:800; letter-spacing:-.02em; color:var(--navy); }
+  .score-so-far { position:sticky; top:92px; z-index:20; background:#fff; border:1px solid var(--border); border-radius:999px; padding:10px 16px; box-shadow:0 8px 24px rgba(11,37,69,.08); }
+  @media (min-width:768px) { #mobileMenu { display:none !important; } }
+  @media (max-width:767px) { .eyebrow { letter-spacing:.12em; } .brand-name { font-size:15px; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; } }
 </style>
 </head>
 <body>
 
-<div class="announce">
-  <a href="book.html">Book a conversation: 30 minutes, for COOs and operations directors. Book now</a>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="announce"><a href="test.html">Free 5-Part Test. Two minutes.</a></div>
 <header id="nav">
   <div class="nav-inner">
-    <a href="index.html"><img src="angora-logo.jpg" alt="Angora AI Consulting"></a>
+    <a class="brand-lockup" href="/" aria-label="Angora AI Consulting home"><img src="angora-logo.jpg" alt="" width="640" height="535"><span class="brand-name">Angora AI Consulting</span></a>
     <nav class="desktop" aria-label="Main">
+      <a href="test.html" aria-current="page">5-Part Test</a>
       <a href="how-it-works.html">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
       <a href="book.html" class="btn-navy-sm">Book a conversation</a>
     </nav>
-    <button id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">
+    <button id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">
       <span id="menuIconOpen">Menu</span><span id="menuIconClose" hidden>Close</span>
     </button>
   </div>
   <div id="mobileMenu">
+    <a href="test.html" aria-current="page">5-Part Test</a>
     <a href="how-it-works.html">How it works</a>
-    <a href="philosophy.html">What makes Angora different</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="philosophy.html">Method</a>
+    <a href="checklist.html">Checklist</a>
     <a href="book.html" class="strong">Book a conversation</a>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <!-- Hero -->
 <section class="hero">
   <div class="wrap">
     <div class="narrow">
-      <p class="eyebrow">Free test for independent owners</p>
+      <p class="eyebrow">For COOs and operations directors</p>
       <h1>The 5-Part AI Strategy Test</h1>
       <p class="lede">Five questions. Two minutes. One score. The test shows whether your firm's AI use rests on a written plan, or on habit.</p>
       <p class="lede">Answer each question with a yes or a no, and give a short written answer where one is asked for. A short written answer counts as a yes, and the button below each written question counts as a no.</p>
@@ -183,7 +204,7 @@
 
       <div class="how-box">
         <h3>How scoring works</h3>
-        <p>Each yes is worth 1 point, so your total score runs from 0 to 5. Your answers stay in your browser, and nothing you type is sent, saved, or emailed.</p>
+        <p>Each yes is worth 1 point, so your total score runs from 0 to 5. Your typed answers stay in your browser. If you click the result email button, only your score is prefilled.</p>
       </div>
 
       <p class="score-so-far" id="scoreSoFar" aria-live="polite">Your score so far: <span class="score-num" id="scoreNum">0 of 5</span> &middot; <span id="answeredNum">0 of 5 questions answered</span></p>
@@ -191,9 +212,9 @@
       <div class="questions">
         <div class="q-card" data-q="q1">
           <p class="q-num">Question 1 of 5</p>
-          <p class="q-text">Can you name the three tasks where AI does most of your firm's work?</p>
+          <p class="q-text" id="q1-label">Can you name the three tasks where AI does most of your firm's work?</p>
           <p class="q-help">Name the three tasks in short phrases, one task per line if that helps. If you cannot name them, tap the button below.</p>
-          <textarea class="q-input" id="q1" rows="3" aria-label="Name the three tasks where AI does most of your firm's work" placeholder="Task 1, task 2, task 3"></textarea>
+          <textarea class="q-input" id="q1" rows="3" aria-labelledby="q1-label" placeholder="Task 1, task 2, task 3"></textarea>
           <div class="yn-row">
             <button type="button" class="yn-btn" data-q="q1" data-value="no" data-clears-text="true" aria-pressed="false">I cannot name them</button>
           </div>
@@ -202,9 +223,9 @@
 
         <div class="q-card" data-q="q2">
           <p class="q-num">Question 2 of 5</p>
-          <p class="q-text">Can you explain in one sentence what the tool does with your data?</p>
+          <p class="q-text" id="q2-label">Can you explain in one sentence what the tool does with your data?</p>
           <p class="q-help">Write one sentence that says what the tool does with your data. If you cannot explain it, tap the button below.</p>
-          <input class="q-input" type="text" id="q2" aria-label="Explain in one sentence what the tool does with your data" placeholder="What does the tool do with your data?">
+          <input class="q-input" type="text" id="q2" aria-labelledby="q2-label" placeholder="What does the tool do with your data?">
           <div class="yn-row">
             <button type="button" class="yn-btn" data-q="q2" data-value="no" data-clears-text="true" aria-pressed="false">I cannot explain it</button>
           </div>
@@ -213,8 +234,8 @@
 
         <div class="q-card" data-q="q3">
           <p class="q-num">Question 3 of 5</p>
-          <p class="q-text">Does your team check names, dates, and numbers before they send AI output?</p>
-          <div class="yn-row" role="group" aria-label="Question 3 answer">
+          <p class="q-text" id="q3-label">Does your team check names, dates, and numbers before they send AI output?</p>
+          <div class="yn-row" role="group" aria-labelledby="q3-label">
             <button type="button" class="yn-btn" data-q="q3" data-value="yes" aria-pressed="false">Yes</button>
             <button type="button" class="yn-btn" data-q="q3" data-value="no" aria-pressed="false">No</button>
           </div>
@@ -223,8 +244,8 @@
 
         <div class="q-card" data-q="q4">
           <p class="q-num">Question 4 of 5</p>
-          <p class="q-text">Did your last AI purchase follow a written plan, or did it follow a demo?</p>
-          <div class="yn-row" role="group" aria-label="Question 4 answer">
+          <p class="q-text" id="q4-label">Did your last AI purchase follow a written plan, or did it follow a demo?</p>
+          <div class="yn-row" role="group" aria-labelledby="q4-label">
             <button type="button" class="yn-btn" data-q="q4" data-value="yes" aria-pressed="false">Written plan</button>
             <button type="button" class="yn-btn" data-q="q4" data-value="no" aria-pressed="false">A demo</button>
           </div>
@@ -233,8 +254,8 @@
 
         <div class="q-card" data-q="q5">
           <p class="q-num">Question 5 of 5</p>
-          <p class="q-text">Does your firm have a written rule on AI use that staff actually follow?</p>
-          <div class="yn-row" role="group" aria-label="Question 5 answer">
+          <p class="q-text" id="q5-label">Does your firm have a written rule on AI use that staff actually follow?</p>
+          <div class="yn-row" role="group" aria-labelledby="q5-label">
             <button type="button" class="yn-btn" data-q="q5" data-value="yes" aria-pressed="false">Yes</button>
             <button type="button" class="yn-btn" data-q="q5" data-value="no" aria-pressed="false">No</button>
           </div>
@@ -242,15 +263,15 @@
         </div>
       </div>
 
-      <div class="result" id="resultPanel" aria-live="polite">
+      <div class="result" id="resultPanel" aria-live="polite" hidden>
         <p class="eyebrow">Your result</p>
         <p class="result-score" id="resultScore">Your score: 0 of 5</p>
-        <p class="result-band" id="resultBand">Answer all five questions to see your result.</p>
-        <p class="result-text" id="resultText">Answer all five questions to see your result and your next step.</p>
+        <p class="result-band" id="resultBand"></p>
+        <p class="result-text" id="resultText"></p>
         <p class="result-note" id="resultNote">This test is a starting point for a conversation, not a diagnosis of your firm.</p>
         <div class="result-links">
-          <a href="mailto:matthew@angoraaiconsulting.com?subject=30%20Minute%20Conversation%20Request" class="btn btn-gold" id="bookCta">Book a 30 minute conversation</a>
-          <a href="checklist.html" class="btn-outline">See the seven places the curve gets steep</a>
+          <a href="mailto:matthew@angoraaiconsulting.com?subject=30%20Minute%20Conversation%20Request" class="btn btn-gold" id="bookCta">Email my score and book</a>
+          <a href="checklist.html" class="btn-outline">See the seven workflow checks</a>
           <button type="button" class="btn btn-ghost" id="clearBtn" style="color:#fff;">Clear my answers</button>
         </div>
       </div>
@@ -262,8 +283,8 @@
 <section class="closing">
   <div class="wrap">
     <div class="narrow" style="margin:0 auto;">
-      <p>Five questions show whether a firm's AI strategy is real, and most firms fail three of them. Bring your score to the conversation, and name the question your firm could not answer.</p>
-      <p style="margin-top:40px;"><a href="mailto:matthew@angoraaiconsulting.com?subject=30%20Minute%20Conversation%20Request" class="btn btn-gold">Book a 30 minute conversation</a></p>
+      <p>Your score shows which parts of your plan are written and checked. Bring the score and the question your firm could not answer.</p>
+      <p style="margin-top:40px;"><a href="book.html" class="btn btn-gold">Book a 30-minute conversation</a></p>
     </div>
   </div>
 </section>
@@ -272,15 +293,18 @@
 <footer>
   <div class="wrap foot">
     <div class="foot-links">
+      <a href="test.html">5-Part Test</a>
       <a href="how-it-works.html">How it works</a>
-      <a href="philosophy.html">What makes Angora different</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="philosophy.html">Method</a>
+      <a href="checklist.html">Checklist</a>
       <a href="book.html">Book a conversation</a>
       <a href="https://www.linkedin.com/company/angora-ai-consulting/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="privacy.html">Privacy</a>
     </div>
     <p class="mail"><a href="mailto:matthew@angoraaiconsulting.com">matthew@angoraaiconsulting.com</a></p>
     <p class="slogan">Making the exceptional accessible</p>
-    <p class="copy">&copy; <span id="year">2026</span> Angora AI Consulting. All rights reserved.</p>
+    <p class="copy">&copy; <span id="year">2026</span> Angora AI Consulting LLC. All rights reserved.</p>
   </div>
 </footer>
 
@@ -294,7 +318,7 @@
   //   The band shows only once all five questions are answered.
   (function () {
     var BOOK_BASE = 'mailto:matthew@angoraaiconsulting.com';
-    var BOOK_SUBJECT = '30 Minute Conversation Request';
+    var BOOK_SUBJECT = '30-Minute Conversation Request';
     var answers = { q1: null, q2: null, q3: null, q4: null, q5: null };
 
     var scoreNum = document.getElementById('scoreNum');
@@ -303,11 +327,12 @@
     var resultBand = document.getElementById('resultBand');
     var resultText = document.getElementById('resultText');
     var bookCta = document.getElementById('bookCta');
+    var resultPanel = document.getElementById('resultPanel');
 
     var BANDS = {
-      low:  { band: 'No strategy.',  text: 'Your answers show no written plan behind your AI use yet, and the work is not mapped, checked, or written down. Book a 30 minute conversation, bring your score with you, and name the task that costs the most time.' },
-      mid:  { band: 'A start.',      text: 'Your answers show a start, with some parts of a strategy in place and the rest still missing. Book a 30 minute conversation, bring your score with you, and name the task that costs the most time.' },
-      high: { band: 'A strategy with a check.', text: 'Your answers show a strategy with a check, and most parts of the plan are already in place. Book a 30 minute conversation to plan the next step, and keep the check on every output.' }
+      low:  { band: 'No written plan yet.',  text: 'Your answers show missing parts in the written plan or human check. The $1,500 diagnostic scores spend, use, workflows, check, and rules from evidence.' },
+      mid:  { band: 'A start.',      text: 'Some parts of your plan are in place, and the rest are missing. The $1,500 diagnostic identifies which gap to fix first.' },
+      high: { band: 'A plan with a check.', text: 'Most parts of your plan are written and checked. Book a conversation only if one workflow still costs more time than it should.' }
     };
 
     function score() {
@@ -332,9 +357,10 @@
       scoreNum.textContent = r.score + ' of 5';
       answeredNum.textContent = r.answered + ' of 5 questions answered';
       resultScore.textContent = 'Your score: ' + r.score + ' of 5';
+      resultPanel.hidden = r.answered < 5;
       if (r.answered < 5) {
-        resultBand.textContent = 'Answer all five questions to see your result.';
-        resultText.textContent = 'Answer all five questions to see your result and your next step.';
+        resultBand.textContent = '';
+        resultText.textContent = '';
         bookCta.href = BOOK_BASE + '?subject=' + encodeURIComponent(BOOK_SUBJECT);
       } else {
         var b = r.score <= 2 ? BANDS.low : (r.score === 3 ? BANDS.mid : BANDS.high);
@@ -342,7 +368,7 @@
         resultText.textContent = b.text;
         bookCta.href = BOOK_BASE
           + '?subject=' + encodeURIComponent('5-Part AI Strategy Test \u2014 Score ' + r.score + ' of 5')
-          + '&body=' + encodeURIComponent('My test score is ' + r.score + ' of 5. I would like to book a 30 minute conversation.');
+          + '&body=' + encodeURIComponent('My test score is ' + r.score + ' of 5.\nCompany:\nRole:\nFirm size:\nTool we already pay for:\nWorkflow I want to discuss:\nTwo times that work, with time zone:');
       }
     }
 
@@ -414,7 +440,8 @@
     }
     btn.addEventListener('click', function () { setOpen(!menu.classList.contains('open')); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); btn.focus(); } });
+    window.matchMedia('(min-width: 768px)').addEventListener('change', function (e) { if (e.matches) setOpen(false); });
   })();
 </script>
 </body>

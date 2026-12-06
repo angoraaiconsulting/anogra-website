@@ -3,56 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>AI strategy for 20–100 person firms | Angora AI Consulting</title>
-<meta name="description" content="Angora AI Consulting helps 20–100 person consulting, engineering, and architecture firms get real work from the AI they already pay for, one workflow at a time.">
+<meta name="description" content="Free 5-Part Test and paid diagnostic for 20–100 person consulting, engineering, architecture, and operations-heavy firms already paying for AI tools.">
 <link rel="canonical" href="https://angoraaiconsulting.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Angora AI Consulting">
 <meta property="og:title" content="AI strategy for 20–100 person firms | Angora AI Consulting">
-<meta property="og:description" content="Angora AI Consulting helps 20–100 person consulting, engineering, and architecture firms get real work from the AI they already pay for, one workflow at a time.">
+<meta property="og:description" content="Free 5-Part Test and paid diagnostic for 20–100 person consulting, engineering, architecture, and operations-heavy firms already paying for AI tools.">
 <meta property="og:url" content="https://angoraaiconsulting.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
-      },
-      colors: {
-        brand: {
-          navy: '#0B2545',
-          navyDeep: '#071A33',
-          navyHover: '#133560',
-          gold: '#BFA282',
-          goldDark: '#7A5C36',
-          goldLight: '#E8DFD5',
-          bg: '#FAFBFC',
-          section: '#F1F5F9',
-          card: '#FFFFFF',
-          border: '#E2E8F0',
-        }
-      }
-    }
-  }
-}
-</script>
-<style>
-  html { -webkit-font-smoothing: antialiased; }
-  body { text-rendering: optimizeLegibility; }
-  .gold-rule { background: linear-gradient(90deg, transparent, #BFA282, transparent); height: 1px; }
-  .faq-answer { max-height: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.22,1,.36,1); }
-  .faq-item.open .faq-answer { max-height: 300px; }
-  .faq-item.open .faq-icon { transform: rotate(45deg); }
-  .faq-icon { transition: transform .3s ease; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <meta property="og:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="535">
+<meta property="og:image:alt" content="Angora AI Consulting logo">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI strategy for 20–100 person firms | Angora AI Consulting">
+<meta name="twitter:description" content="Free 5-Part Test and paid diagnostic for 20–100 person consulting, engineering, architecture, and operations-heavy firms already paying for AI tools.">
 <meta name="twitter:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
+<meta name="twitter:image:alt" content="Angora AI Consulting logo">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,8 +35,11 @@ tailwind.config = {
       "name": "Angora AI Consulting",
       "url": "https://angoraaiconsulting.com/",
       "email": "matthew@angoraaiconsulting.com",
-      "description": "Angora AI Consulting helps 20–100 person consulting, engineering, and architecture firms get real work from the AI they already pay for, one workflow at a time.",
-      "slogan": "making the exceptional accessible"
+      "description": "Free 5-Part Test and paid diagnostic for 20–100 person consulting, engineering, architecture, and operations-heavy firms already paying for AI tools.",
+      "logo": "https://angoraaiconsulting.com/angora-logo.jpg",
+      "founder": {"@type": "Person", "name": "Matthew Easterday"},
+      "sameAs": ["https://www.linkedin.com/company/angora-ai-consulting/"],
+      "slogan": "Making the exceptional accessible"
     },
     {
       "@type": "WebSite",
@@ -76,248 +52,264 @@ tailwind.config = {
 </head>
 <body class="bg-brand-bg text-slate-800 font-sans">
 
-<!-- Announcement bar: the single action, same on every page -->
+<a class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:text-brand-navy" href="#main">Skip to main content</a>
 <div class="bg-brand-navyDeep text-white text-center text-xs md:text-sm font-semibold tracking-wide py-2.5 px-6">
-  <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation: 30 minutes, for COOs and operations directors. Book now</a>
+  <a href="test.html" class="hover:text-brand-gold transition-colors">Free 5-Part Test. Two minutes.</a>
 </div>
-
-<!-- Header: one work link plus the action only -->
 <header id="nav" class="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-brand-border/70 transition-shadow duration-300">
-  <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
-    <a href="index.html"><img src="/angora-logo.jpg" alt="Angora AI Consulting" class="h-12 w-auto object-contain"></a>
-    <nav class="hidden md:flex items-center gap-8">
+  <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between gap-4">
+    <a href="/" aria-label="Angora AI Consulting home" class="flex items-center gap-3 shrink-0"><img src="/angora-logo.jpg" alt="" width="640" height="535" class="h-12 w-auto object-contain"><span class="font-extrabold tracking-tight text-brand-navy">Angora AI Consulting</span></a>
+    <nav class="hidden md:flex items-center gap-7" aria-label="Main">
+      <a href="test.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">5-Part Test</a>
       <a href="how-it-works.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">How it works</a>
+      <a href="#pricing" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">Pricing</a>
       <a href="book.html" class="bg-brand-navy text-white text-sm font-semibold rounded-full px-5 py-2.5 hover:bg-brand-navyHover transition-colors">Book a conversation</a>
     </nav>
-    <button id="menuBtn" class="md:hidden text-sm font-semibold text-brand-navy" aria-expanded="false">
+    <button id="menuBtn" type="button" class="md:hidden text-sm font-semibold text-brand-navy" aria-expanded="false" aria-controls="mobileMenu">
       <span id="menuIconOpen">Menu</span><span id="menuIconClose" class="hidden">Close</span>
     </button>
   </div>
   <div id="mobileMenu" class="hidden md:hidden border-t border-brand-border bg-white px-6 py-4 flex flex-col gap-4">
+    <a href="test.html" class="text-sm font-semibold text-slate-600">5-Part Test</a>
     <a href="how-it-works.html" class="text-sm font-semibold text-slate-600">How it works</a>
-    <a href="philosophy.html" class="text-sm font-semibold text-slate-600">What makes Angora different</a>
+    <a href="#pricing" class="text-sm font-semibold text-slate-600">Pricing</a>
+    <a href="philosophy.html" class="text-sm font-semibold text-slate-600">Method</a>
+    <a href="checklist.html" class="text-sm font-semibold text-slate-600">Checklist</a>
     <a href="book.html" class="text-sm font-semibold text-brand-navy">Book a conversation</a>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <!-- Section 1: Hero -->
 <section id="top" class="relative bg-brand-navy text-white overflow-hidden">
   <div class="absolute inset-0 pointer-events-none">
     <div class="absolute -top-32 -left-32 w-[560px] h-[560px] rounded-full bg-brand-gold/15 blur-[130px]"></div>
     <div class="absolute top-1/3 -right-40 w-[620px] h-[620px] rounded-full bg-brand-navyHover/60 blur-[140px]"></div>
   </div>
-  <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28">
-    <p class="font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em] mb-7">For COOs and operations directors</p>
-    <h1 class="font-extrabold tracking-tight leading-[1.04] text-[clamp(2.6rem,7vw,5.5rem)] max-w-5xl">Put the AI you already pay for to work, <span class="text-brand-gold">one workflow at a time.</span></h1>
-    <p class="mt-7 text-lg md:text-xl text-white/80 max-w-4xl leading-relaxed">Angora helps 20–100 person consulting, engineering, and architecture firms get real work from the tools they already own. I start with one back-office task, measure it, build it inside your tools, and check it in live use. You talk to me on the call, and I tell you straight if AI can help with that task.</p>
-    <p class="mt-6 font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
-    <div class="mt-10">
-      <a href="book.html" class="inline-block bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation</a>
-      <p class="mt-4 text-white/70">Tell me the task you dread.</p>
-      <p class="mt-3 text-sm text-white/60"><a href="checklist.html" class="underline underline-offset-4 hover:text-white">Prefer to look first? See the seven places the curve gets steep.</a></p>
+  <div class="relative max-w-7xl mx-auto px-6 pt-20 pb-20 md:pt-28 md:pb-28 grid lg:grid-cols-[1.15fr_.85fr] gap-14 items-center">
+    <div>
+      <p class="font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.18em] mb-7">For COOs, operations directors, and owners</p>
+      <h1 class="font-extrabold tracking-tight leading-[1.04] text-[clamp(2.6rem,6vw,5.25rem)]">You already pay for the tools. <span class="text-brand-gold">Make one workflow return measurable work.</span></h1>
+      <p class="mt-7 text-lg md:text-xl text-white/80 leading-relaxed">Angora helps 20–100 person consulting, engineering, architecture, and operations-heavy firms use tools they already own. Start with the free test. Buy the diagnostic only if the score shows a problem worth pricing.</p>
+      <div class="mt-10 flex flex-wrap gap-4">
+        <a href="test.html" class="inline-block bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Take the 2-minute test</a>
+        <a href="book.html" class="inline-block border border-white/40 text-white font-semibold rounded-full px-8 py-4 hover:bg-white/10 transition-colors">Book a 30-minute conversation</a>
+      </div>
+      <p class="mt-5 text-sm text-white/65">No email needed for the test. Your answers stay in your browser.</p>
     </div>
+    <aside class="bg-white text-slate-800 rounded-3xl border border-white/20 shadow-2xl p-7 md:p-9" aria-label="What the diagnostic scores">
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em]">Diagnostic scorecard</p>
+      <h2 class="mt-3 text-2xl md:text-3xl font-extrabold tracking-tight text-brand-navy">Five measures. Evidence first.</h2>
+      <dl class="mt-7 divide-y divide-brand-border">
+        <div class="py-4 flex justify-between gap-6"><dt class="font-bold text-brand-navy">Spend</dt><dd class="text-right text-slate-600">Seats bought and used</dd></div>
+        <div class="py-4 flex justify-between gap-6"><dt class="font-bold text-brand-navy">Use</dt><dd class="text-right text-slate-600">Named tasks and users</dd></div>
+        <div class="py-4 flex justify-between gap-6"><dt class="font-bold text-brand-navy">Workflows</dt><dd class="text-right text-slate-600">Steps, owner, output</dd></div>
+        <div class="py-4 flex justify-between gap-6"><dt class="font-bold text-brand-navy">Check</dt><dd class="text-right text-slate-600">Named human reviewer</dd></div>
+        <div class="py-4 flex justify-between gap-6"><dt class="font-bold text-brand-navy">Rules</dt><dd class="text-right text-slate-600">Written and followed</dd></div>
+      </dl>
+      <p class="mt-6 text-slate-600 leading-relaxed">$1,500 diagnostic. Written report within three business days.</p>
+      <a href="#pricing" class="inline-block mt-5 font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">See prices and deliverables</a>
+    </aside>
   </div>
 </section>
-<!-- Section 2: The task you dread -->
+<!-- Workflow examples -->
 <section class="bg-white py-20 md:py-28">
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Start here</p>
-      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">The task you dread</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Every back office has one. The job nobody wants, done the slow way, every week.</p>
-      <ul class="mt-8 space-y-4 text-lg text-slate-700 leading-relaxed">
-        <li class="flex gap-3"><span class="text-brand-goldDark font-bold">-</span><span>Pulling monthly numbers by hand from three systems and rebuilding them in a spreadsheet.</span></li>
-        <li class="flex gap-3"><span class="text-brand-goldDark font-bold">-</span><span>Calls that go unanswered, and callbacks still owed at the end of the day.</span></li>
-        <li class="flex gap-3"><span class="text-brand-goldDark font-bold">-</span><span>Charges for work already done that never reach the invoice.</span></li>
-        <li class="flex gap-3"><span class="text-brand-goldDark font-bold">-</span><span>Appointments that never get booked, and lapsed clients who never get rebooked.</span></li>
-        <li class="flex gap-3"><span class="text-brand-goldDark font-bold">-</span><span>Tracking license and certification renewal dates in a shared sheet.</span></li>
-      </ul>
-      <p class="mt-8 text-lg text-slate-600 leading-relaxed">If one of these eats your week, that is where we start.</p>
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em] mb-4">Start with repeated work</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Pick the workflow that costs the most hours.</h2>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">The first workflow should be frequent, visible, and easy to check. These are common starting points.</p>
     </div>
+    <ul class="mt-12 grid md:grid-cols-2 gap-x-12 gap-y-5 text-lg text-slate-700 leading-relaxed">
+      <li class="border-t border-brand-border pt-5">Proposal drafts rebuilt from old files for every pursuit.</li>
+      <li class="border-t border-brand-border pt-5">Project updates copied from email, meeting notes, and schedules.</li>
+      <li class="border-t border-brand-border pt-5">RFI and submittal logs checked by hand each week.</li>
+      <li class="border-t border-brand-border pt-5">Timesheet notes rewritten before invoices go out.</li>
+      <li class="border-t border-brand-border pt-5">License and certification dates tracked in a shared sheet.</li>
+      <li class="border-t border-brand-border pt-5">Meeting actions copied into project plans after every call.</li>
+    </ul>
   </div>
 </section>
 
-<!-- Section 3: How the work runs (short version). -->
-<section id="process" class="bg-brand-section py-20 md:py-28 border-y border-brand-border">
+<section id="pricing" class="bg-brand-section py-20 md:py-28 border-y border-brand-border">
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">The work order</p>
-      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">How the work runs</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">One workflow at a time. Map, then Build, then Care. No work that only a licensed professional can judge, no new platform, no whole company rebuild, no outcome promise.</p>
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em] mb-4">Prices and deliverables</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Start free. Buy only the next step you need.</h2>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Each step has a fixed price and a defined output. Training uses a tool your firm already owns.</p>
     </div>
-    <div class="mt-12 grid md:grid-cols-3 gap-6">
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Map</p>
-        <h3 class="mt-3 text-xl font-bold text-brand-navy">Measure the workflow.</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">Map measures the workflow, ranks what to build first, and names what not to build.</p>
-      </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Build</p>
-        <h3 class="mt-3 text-xl font-bold text-brand-navy">Build it inside tools they already own.</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">One list, one owner, one due date, one weekly report. Accepted in live use against criteria agreed in writing before building.</p>
-      </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Care</p>
-        <h3 class="mt-3 text-xl font-bold text-brand-navy">Check it and fix it.</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">Care checks it and fixes it if it breaks, within scope.</p>
-      </div>
-    </div>
-    <div class="mt-12 max-w-4xl">
-      <p class="text-lg text-slate-600 leading-relaxed">Every paid engagement starts with a Map. Start with a 30 minute conversation, then a Map.</p>
-      <a href="book.html" class="inline-block mt-8 bg-brand-navy text-white font-semibold rounded-full px-7 py-3.5 hover:bg-brand-navyHover transition-colors">Book a 30 minute conversation</a>
-    </div>
-  </div>
-</section>
-
-<section id="pricing" class="bg-white py-20 md:py-28">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-4xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Pricing</p>
-      <h2 class="mt-3 text-4xl md:text-5xl font-extrabold tracking-tight text-brand-navy">What it costs</h2>
-      <p class="mt-5 text-lg text-slate-600 leading-relaxed">No surprises. You know the price before we talk.</p>
-    </div>
-    <div class="mt-12 grid md:grid-cols-3 gap-6">
-      <div class="bg-brand-section rounded-2xl border border-brand-border p-8 flex flex-col">
-        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Diagnostic</p>
-        <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">$1,500</p>
-        <p class="mt-2 text-sm font-semibold text-slate-600">One time, paid at booking.</p>
-        <p class="mt-5 text-lg font-bold leading-relaxed text-brand-navy">Five measures scored, with the dollar waste named.</p>
-        <div class="h-px bg-brand-border my-5"></div>
-        <p class="text-slate-600 leading-relaxed">You bring your AI invoices and your workflow. I score spend, use, workflows, check, and rules, and I write up what your AI spend returns.</p>
-        <p class="mt-3.5 text-slate-600 leading-relaxed">One 60 minute conversation, plus a written report and a walkthrough.</p>
-      </div>
-      <div class="bg-brand-section rounded-2xl border border-brand-border p-8 flex flex-col">
-        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Core training</p>
+    <div class="mt-12 grid md:grid-cols-2 xl:grid-cols-4 gap-6">
+      <article class="bg-white rounded-2xl border border-brand-border p-8 flex flex-col">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em]">1. 5-Part Test</p>
+        <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">Free</p>
+        <p class="mt-5 text-slate-600 leading-relaxed">Five questions score your written plan and human check. The result appears on the page in about two minutes.</p>
+        <a href="test.html" class="mt-auto pt-8 font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Take the test</a>
+      </article>
+      <article class="bg-brand-navy text-white rounded-2xl border-2 border-brand-gold p-8 flex flex-col shadow-xl">
+        <p class="font-mono text-brand-gold text-xs font-bold uppercase tracking-[0.18em]">2. Diagnostic · Start here</p>
+        <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight">$1,500</p>
+        <p class="mt-2 text-sm font-semibold text-white/70">Paid in full at booking.</p>
+        <p class="mt-5 text-white/80 leading-relaxed">Bring tool invoices, seat counts, and one workflow. We meet for 60 minutes. You receive a written five-measure report within three business days, then a 30-minute walkthrough.</p>
+        <p class="mt-4 text-white/80 leading-relaxed">The report names unused spend only where your evidence shows it.</p>
+        <a href="book.html" class="mt-auto pt-8 font-semibold text-brand-gold underline underline-offset-4">Request the diagnostic</a>
+      </article>
+      <article class="bg-white rounded-2xl border border-brand-border p-8 flex flex-col">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em]">3. Core training</p>
         <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">$4,900</p>
-        <p class="mt-2 text-sm font-semibold text-slate-600">One time. No new tools to buy.</p>
-        <p class="mt-5 text-lg font-bold leading-relaxed text-brand-navy">Your team learns to use the AI you already pay for.</p>
-        <div class="h-px bg-brand-border my-5"></div>
-        <p class="text-slate-600 leading-relaxed">Multi-session live training for your team, built around your firm's actual work.</p>
-        <p class="mt-3.5 text-slate-600 leading-relaxed">It ends with one workflow built for your firm and installed in your SOPs.</p>
-      </div>
-      <div class="bg-brand-section rounded-2xl border border-brand-border p-8 flex flex-col">
-        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Advisory</p>
+        <p class="mt-2 text-sm font-semibold text-slate-600">One time.</p>
+        <p class="mt-5 text-slate-600 leading-relaxed">Live multi-session training for the workflow owner, staff who run the task, and the person who checks output. Schedule and attendee list are set before booking.</p>
+        <p class="mt-4 text-slate-600 leading-relaxed">Training ends with one workflow built, checked, and written into your SOPs.</p>
+        <a href="book.html" class="mt-auto pt-8 font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Discuss training</a>
+      </article>
+      <article class="bg-white rounded-2xl border border-brand-border p-8 flex flex-col">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em]">4. Advisory · Optional</p>
         <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">$490 <small class="text-xl font-bold text-slate-600">a month</small></p>
-        <p class="mt-2 text-sm font-semibold text-slate-600">Optional. Cancel anytime.</p>
-        <p class="mt-5 text-lg font-bold leading-relaxed text-brand-navy">Questions and ideas about the workflow, answered.</p>
-        <div class="h-px bg-brand-border my-5"></div>
-        <p class="text-slate-600 leading-relaxed">After the training, ask me anything about the workflow we installed.</p>
-        <p class="mt-3.5 text-slate-600 leading-relaxed">No contract. No minimum term.</p>
+        <p class="mt-2 text-sm font-semibold text-slate-600">After training. Cancel anytime.</p>
+        <p class="mt-5 text-slate-600 leading-relaxed">Ask questions and test ideas about the installed workflow. Advisory does not include new workflow builds or team training.</p>
+        <a href="book.html" class="mt-auto pt-8 font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Ask about advisory</a>
+      </article>
+    </div>
+    <p class="mt-8 text-slate-600">Any added software license is priced before you buy it. License fees go to the vendor, not Angora.</p>
+  </div>
+</section>
+<section class="bg-white py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-14">
+    <div>
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em] mb-4">What Angora does differently</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Your workflow. Your tools. A named check.</h2>
+      <div class="mt-10 space-y-7 text-lg leading-relaxed">
+        <p><strong class="text-brand-navy">Your workflow, not a demo.</strong> <span class="text-slate-600">Training uses one task your team already performs.</span></p>
+        <p><strong class="text-brand-navy">Your tools, not a new platform.</strong> <span class="text-slate-600">We confirm Copilot, Gemini, Claude, or ChatGPT before booking.</span></p>
+        <p><strong class="text-brand-navy">A named check.</strong> <span class="text-slate-600">One person checks names, dates, and numbers before output leaves the firm.</span></p>
+        <p><strong class="text-brand-navy">Written into the SOP.</strong> <span class="text-slate-600">The final steps, owner, and check are recorded where staff can find them.</span></p>
       </div>
     </div>
-    <div class="mt-12 text-center">
-      <p class="text-lg text-slate-600 leading-relaxed">If you are not sure which step fits, book the conversation and ask.</p>
-      <a href="mailto:matthew@angoraaiconsulting.com?subject=30%20minute%20conversation" class="inline-block mt-6 bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation</a>
+    <div class="bg-brand-section rounded-3xl border border-brand-border p-8 md:p-10">
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em]">Diagnostic limits</p>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight text-brand-navy">What the report can and cannot prove</h2>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Each measure passes or fails against evidence you provide. The report shows the evidence, score, and next decision.</p>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed">A 60-minute call cannot observe daily checking or measure time saved. The report states those limits in writing.</p>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed">If the evidence shows no useful workflow, I will say so before you buy training.</p>
+      <a href="how-it-works.html" class="inline-block mt-8 font-semibold text-brand-navy underline decoration-brand-gold decoration-2 underline-offset-4">Read how each step works</a>
     </div>
   </div>
 </section>
-<!-- Section 4: What happens on the conversation -->
-<section class="bg-brand-section py-20 md:py-28">
+<section class="bg-brand-section py-20 md:py-28 border-y border-brand-border">
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">The conversation</p>
-      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">What happens on the conversation</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Bring the task you dread. No prep needed.</p>
-      <p class="mt-5 text-lg text-slate-600 leading-relaxed">You leave with a straight read on whether a Map fits your operation, and which workflow to measure first.</p>
-      <p class="mt-5 text-lg text-slate-600 leading-relaxed">What happens next: a Map, then a Build only if the Map names one. If the fit is not there, I will say so. No pressure to buy.</p>
-      <a href="book.html" class="inline-block mt-8 bg-brand-navy text-white font-semibold rounded-full px-7 py-3.5 hover:bg-brand-navyHover transition-colors">Book a 30 minute conversation</a>
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em] mb-4">The first conversation</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Thirty minutes. One workflow. A direct answer.</h2>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Bring one repeated workflow, your current tool, and your test score if you took the test. I will say whether the diagnostic fits and why.</p>
+      <a href="book.html" class="inline-block mt-8 bg-brand-navy text-white font-semibold rounded-full px-7 py-3.5 hover:bg-brand-navyHover transition-colors">Book a 30-minute conversation</a>
     </div>
   </div>
 </section>
-
 <section class="bg-white py-20 md:py-28 border-t border-brand-border">
   <div class="max-w-7xl mx-auto px-6">
     <div class="flex flex-col md:flex-row gap-10 md:gap-14 md:items-start">
-      <img src="linkedin.jpg" alt="Matthew Easterday, Founder, Angora AI Consulting" class="w-40 h-40 md:w-52 md:h-52 rounded-2xl object-cover border border-brand-border shrink-0">
+      <img src="linkedin.jpg" alt="Matthew Easterday" width="400" height="400" loading="lazy" decoding="async" class="w-40 h-40 md:w-52 md:h-52 rounded-2xl object-cover border border-brand-border shrink-0">
       <div class="max-w-3xl">
         <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Who you will talk to</p>
         <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Matthew Easterday</h2>
-        <p class="mt-3 text-lg font-semibold text-brand-navy">Founder, Angora AI Consulting</p>
-        <p class="mt-6 text-lg text-slate-600 leading-relaxed">I help 20–100 person consulting, engineering, architecture, and operations-heavy firms get real work out of the AI they already pay for.</p>
+        <p class="mt-3 text-lg font-semibold text-brand-navy">Founder, Angora AI Consulting LLC · Shakopee, Minnesota</p>
+        <p class="mt-6 text-lg text-slate-600 leading-relaxed">I run the diagnostic, teach the training, and write the report. Meetings run on Google Meet.</p>
         <div class="mt-5 flex items-center gap-4">
           <p class="text-lg text-slate-600 leading-relaxed">I completed AI for Business through Wharton Online.</p>
-          <img src="5100c6ab53567ac92051b6dfeb8b2bd1.png" alt="Wharton Online — AI for Business" class="w-20 h-20 md:w-24 md:h-24 shrink-0">
+          <span class="bg-white border border-brand-border rounded-2xl p-2 shrink-0"><img src="5100c6ab53567ac92051b6dfeb8b2bd1.png" alt="Wharton Online AI for Business badge" width="400" height="400" loading="lazy" decoding="async" class="w-16 h-16 md:w-20 md:h-20"></span>
         </div>
-        <p class="mt-5 text-lg text-slate-600 leading-relaxed">You talk to me on the call.</p>
-        <a href="book.html" class="inline-block mt-8 text-lg font-semibold text-brand-navy underline underline-offset-4 hover:text-brand-navyHover transition-colors">Book a 30 minute conversation</a>
+        <p class="mt-5 text-lg text-slate-600 leading-relaxed">You speak with me, not a sales team or a subcontractor.</p>
+        <a href="book.html" class="inline-block mt-8 text-lg font-semibold text-brand-navy underline underline-offset-4 hover:text-brand-navyHover transition-colors">Book a 30-minute conversation</a>
       </div>
     </div>
   </div>
 </section>
-<!-- Section 5: Your data, short -->
+<!-- Your data -->
 <section class="bg-white py-20 md:py-28">
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
       <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Your data</p>
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Your data stays yours.</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Your data never trains models. What I build for you stays yours.</p>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">I do not use your work to train a model. We check your tool settings before client material enters a workflow.</p>
     </div>
   </div>
 </section>
 
-<!-- Section 6: FAQ, four only -->
 <section class="bg-brand-bg py-20 md:py-28 border-t border-brand-border">
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Questions</p>
-      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">The hard questions, answered upfront.</h2>
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.18em] mb-4">Questions</p>
+      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Questions before you buy</h2>
       <div class="mt-12 space-y-4">
         <div class="faq-item bg-white rounded-2xl border border-brand-border px-8 py-6">
-          <button class="faq-toggle w-full flex items-center justify-between gap-6 text-left">
-            <span class="text-lg font-bold text-brand-navy">Are you trying to sell us a new software platform?</span>
-            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0">+</span>
-          </button>
-          <div class="faq-answer"><p class="pt-4 text-slate-600 leading-relaxed">No. I don't sell software. I design and implement workflows using the tools and platforms your company already uses, where possible, and the Map confirms any new licenses. Licenses are paid to the vendor directly, not included in Angora fees.</p></div>
+          <h3><button type="button" class="faq-toggle w-full flex items-center justify-between gap-6 text-left" aria-expanded="false" aria-controls="faq-a1">
+            <span class="text-lg font-bold text-brand-navy">What do you need for the diagnostic?</span>
+            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </button></h3>
+          <div class="faq-answer" id="faq-a1" hidden><p class="pt-4 text-slate-600 leading-relaxed">Current tool invoices, seat counts, named users, and one workflow with a recent output. Do not send client or billing records.</p></div>
         </div>
         <div class="faq-item bg-white rounded-2xl border border-brand-border px-8 py-6">
-          <button class="faq-toggle w-full flex items-center justify-between gap-6 text-left">
-            <span class="text-lg font-bold text-brand-navy">What will I learn in the conversation?</span>
-            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0">+</span>
-          </button>
-          <div class="faq-answer"><p class="pt-4 text-slate-600 leading-relaxed">Where AI can help with the task you dread, and where to be careful. Thirty minutes, no pressure to buy.</p></div>
+          <h3><button type="button" class="faq-toggle w-full flex items-center justify-between gap-6 text-left" aria-expanded="false" aria-controls="faq-a2">
+            <span class="text-lg font-bold text-brand-navy">What if the diagnostic finds no waste?</span>
+            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </button></h3>
+          <div class="faq-answer" id="faq-a2" hidden><p class="pt-4 text-slate-600 leading-relaxed">The report will say so. You still receive five scores, the evidence used, and the next decision.</p></div>
         </div>
         <div class="faq-item bg-white rounded-2xl border border-brand-border px-8 py-6">
-          <button class="faq-toggle w-full flex items-center justify-between gap-6 text-left">
-            <span class="text-lg font-bold text-brand-navy">What if our workflows aren't ready for AI?</span>
-            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0">+</span>
-          </button>
-          <div class="faq-answer"><p class="pt-4 text-slate-600 leading-relaxed">I will tell you on the conversation. I don't force AI into brittle systems. Instead, I'll tell you straight what a sensible first step looks like, so your team starts from a solid base first.</p></div>
+          <h3><button type="button" class="faq-toggle w-full flex items-center justify-between gap-6 text-left" aria-expanded="false" aria-controls="faq-a3">
+            <span class="text-lg font-bold text-brand-navy">Who should attend training?</span>
+            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </button></h3>
+          <div class="faq-answer" id="faq-a3" hidden><p class="pt-4 text-slate-600 leading-relaxed">The workflow owner, staff who run the task, and the person who checks output. We set the attendee list before booking.</p></div>
         </div>
         <div class="faq-item bg-white rounded-2xl border border-brand-border px-8 py-6">
-          <button class="faq-toggle w-full flex items-center justify-between gap-6 text-left">
-            <span class="text-lg font-bold text-brand-navy">What happens after the build?</span>
-            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0">+</span>
-          </button>
-          <div class="faq-answer"><p class="pt-4 text-slate-600 leading-relaxed">You keep everything: the workflows, the SOPs, the walkthroughs. If you want ongoing support after that, I check it and fix it if it breaks, within scope. No obligation.</p></div>
+          <h3><button type="button" class="faq-toggle w-full flex items-center justify-between gap-6 text-left" aria-expanded="false" aria-controls="faq-a4">
+            <span class="text-lg font-bold text-brand-navy">Do you work in our current tool?</span>
+            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </button></h3>
+          <div class="faq-answer" id="faq-a4" hidden><p class="pt-4 text-slate-600 leading-relaxed">Training uses Copilot, Gemini, Claude, or ChatGPT when your firm already pays for one. We confirm the tool before booking.</p></div>
+        </div>
+        <div class="faq-item bg-white rounded-2xl border border-brand-border px-8 py-6">
+          <h3><button type="button" class="faq-toggle w-full flex items-center justify-between gap-6 text-left" aria-expanded="false" aria-controls="faq-a5">
+            <span class="text-lg font-bold text-brand-navy">What happens to our data?</span>
+            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </button></h3>
+          <div class="faq-answer" id="faq-a5" hidden><p class="pt-4 text-slate-600 leading-relaxed">I do not use your work to train a model. We check account settings before client material enters a workflow.</p></div>
+        </div>
+        <div class="faq-item bg-white rounded-2xl border border-brand-border px-8 py-6">
+          <h3><button type="button" class="faq-toggle w-full flex items-center justify-between gap-6 text-left" aria-expanded="false" aria-controls="faq-a6">
+            <span class="text-lg font-bold text-brand-navy">Can we cancel advisory?</span>
+            <span class="faq-icon text-brand-goldDark text-2xl leading-none shrink-0" aria-hidden="true">+</span>
+          </button></h3>
+          <div class="faq-answer" id="faq-a6" hidden><p class="pt-4 text-slate-600 leading-relaxed">Yes. Cancel by email at any time. Advisory covers questions about the installed workflow, not new builds or team training.</p></div>
         </div>
       </div>
     </div>
   </div>
 </section>
-
 <!-- Section 7: Closing CTA -->
 <section class="relative bg-brand-navyDeep text-white py-20 md:py-28 overflow-hidden">
   <div class="max-w-7xl mx-auto px-6 text-center">
-    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">Thirty minutes. Tell me the task you dread, and I'll tell you straight whether AI can help with it.</h2>
-    <a href="book.html" class="inline-block mt-10 bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation</a>
+    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">Take the test first. Then decide whether the diagnostic is worth $1,500.</h2>
+    <div class="mt-10 flex flex-wrap justify-center gap-4"><a href="test.html" class="inline-block bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Take the 2-minute test</a><a href="book.html" class="inline-block border border-white/40 text-white font-semibold rounded-full px-8 py-4 hover:bg-white/10 transition-colors">Book a 30-minute conversation</a></div>
   </div>
 </section>
 </main>
 
-<!-- Footer: same nav as header, plus contact, tagline, copyright. No Proof link here. -->
 <footer class="bg-brand-navyDeep text-white/50 py-12 border-t border-white/10">
   <div class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-6">
     <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs font-semibold uppercase tracking-[0.14em]">
+      <a href="test.html" class="hover:text-brand-gold transition-colors">5-Part Test</a>
       <a href="how-it-works.html" class="hover:text-brand-gold transition-colors">How it works</a>
-      <a href="philosophy.html" class="hover:text-brand-gold transition-colors">What makes Angora different</a>
+      <a href="#pricing" class="hover:text-brand-gold transition-colors">Pricing</a>
+      <a href="philosophy.html" class="hover:text-brand-gold transition-colors">Method</a>
+      <a href="checklist.html" class="hover:text-brand-gold transition-colors">Checklist</a>
       <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation</a>
       <a href="https://www.linkedin.com/company/angora-ai-consulting/" target="_blank" rel="noopener" class="hover:text-brand-gold transition-colors">LinkedIn</a>
       <a href="privacy.html" class="hover:text-brand-gold transition-colors">Privacy</a>
     </div>
     <p class="text-sm"><a href="mailto:matthew@angoraaiconsulting.com" class="hover:text-brand-gold transition-colors">matthew@angoraaiconsulting.com</a></p>
     <p class="font-mono text-brand-gold text-xs font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
-    <p class="text-xs">&copy; <span id="year">2026</span> Angora AI Consulting. All rights reserved.</p>
+    <p class="text-xs">&copy; <span id="year">2026</span> Angora AI Consulting LLC. All rights reserved.</p>
   </div>
 </footer>
 
@@ -325,10 +317,18 @@ tailwind.config = {
   // FAQ toggle (one open at a time)
   document.querySelectorAll('.faq-toggle').forEach(btn => {
     btn.addEventListener('click', () => {
-      const item = btn.closest('.faq-item');
-      const wasOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
-      if (!wasOpen) item.classList.add('open');
+      const answer = document.getElementById(btn.getAttribute('aria-controls'));
+      const willOpen = btn.getAttribute('aria-expanded') !== 'true';
+      document.querySelectorAll('.faq-toggle').forEach(other => {
+        other.setAttribute('aria-expanded', 'false');
+        document.getElementById(other.getAttribute('aria-controls')).hidden = true;
+        other.closest('.faq-item').classList.remove('open');
+      });
+      if (willOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        answer.hidden = false;
+        btn.closest('.faq-item').classList.add('open');
+      }
     });
   });
 
@@ -356,7 +356,8 @@ tailwind.config = {
     }
     btn.addEventListener('click', function () { setOpen(menu.classList.contains('hidden')); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); btn.focus(); } });
+    window.matchMedia('(min-width: 768px)').addEventListener('change', function (e) { if (e.matches) setOpen(false); });
   })();
 </script>
 </body>

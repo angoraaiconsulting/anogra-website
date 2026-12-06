@@ -3,57 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>Privacy | Angora AI Consulting</title>
-<meta name="description" content="What the Angora AI Consulting site collects, what email is used for, and how client data is handled. No forms, no analytics, no cookies.">
+<meta name="description" content="What the Angora AI Consulting site collects, what email is used for, and how client data is handled. This site sets no cookies and runs no analytics. This site sets no cookies and runs no analytics.">
 <link rel="canonical" href="https://angoraaiconsulting.com/privacy.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Angora AI Consulting">
 <meta property="og:title" content="Privacy | Angora AI Consulting">
-<meta property="og:description" content="What the Angora AI Consulting site collects, what email is used for, and how client data is handled. No forms, no analytics, no cookies.">
+<meta property="og:description" content="What the Angora AI Consulting site collects, what email is used for, and how client data is handled. This site sets no cookies and runs no analytics. This site sets no cookies and runs no analytics.">
 <meta property="og:url" content="https://angoraaiconsulting.com/privacy.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
-      },
-      colors: {
-        brand: {
-          navy: '#0B2545',
-          navyDeep: '#071A33',
-          navyHover: '#133560',
-          gold: '#BFA282',
-          goldDark: '#7A5C36',
-          goldLight: '#E8DFD5',
-          bg: '#FAFBFC',
-          section: '#F1F5F9',
-          card: '#FFFFFF',
-          border: '#E2E8F0',
-        }
-      }
-    }
-  }
-}
-</script>
-<style>
-  html { -webkit-font-smoothing: antialiased; }
-  body { text-rendering: optimizeLegibility; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <meta property="og:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
+<meta property="og:image:width" content="640">
+<meta property="og:image:height" content="535">
+<meta property="og:image:alt" content="Angora AI Consulting logo">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy | Angora AI Consulting">
+<meta name="twitter:description" content="What the Angora AI Consulting site collects, what email is used for, and how client data is handled. This site sets no cookies and runs no analytics. This site sets no cookies and runs no analytics.">
 <meta name="twitter:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
+<meta name="twitter:image:alt" content="Angora AI Consulting logo">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Privacy",
-  "description": "What the Angora AI Consulting site collects, what email is used for, and how client data is handled.",
+  "description": "What the Angora AI Consulting site collects, what email is used for, and how client data is handled. This site sets no cookies and runs no analytics.",
   "url": "https://angoraaiconsulting.com/privacy.html"
 }
 </script>
@@ -61,37 +39,40 @@ tailwind.config = {
 
 <body class="bg-brand-bg text-slate-800 font-sans">
 
-<!-- Announcement bar: the single action, same on every page -->
+<a class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:text-brand-navy" href="#main">Skip to main content</a>
 <div class="bg-brand-navyDeep text-white text-center text-xs md:text-sm font-semibold tracking-wide py-2.5 px-6">
-  <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation: 30 minutes, for COOs and operations directors. Book now</a>
+  <a href="test.html" class="hover:text-brand-gold transition-colors">Free 5-Part Test. Two minutes.</a>
 </div>
-
-<!-- Header: one work link plus the action only -->
 <header id="nav" class="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-brand-border/70 transition-shadow duration-300">
-  <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
-    <a href="index.html"><img src="/angora-logo.jpg" alt="Angora AI Consulting" class="h-12 w-auto object-contain"></a>
-    <nav class="hidden md:flex items-center gap-8">
+  <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between gap-4">
+    <a href="/" aria-label="Angora AI Consulting home" class="flex items-center gap-3 shrink-0"><img src="/angora-logo.jpg" alt="" width="640" height="535" class="h-12 w-auto object-contain"><span class="font-extrabold tracking-tight text-brand-navy">Angora AI Consulting</span></a>
+    <nav class="hidden md:flex items-center gap-7" aria-label="Main">
+      <a href="test.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">5-Part Test</a>
       <a href="how-it-works.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">How it works</a>
+      <a href="index.html#pricing" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">Pricing</a>
       <a href="book.html" class="bg-brand-navy text-white text-sm font-semibold rounded-full px-5 py-2.5 hover:bg-brand-navyHover transition-colors">Book a conversation</a>
     </nav>
-    <button id="menuBtn" class="md:hidden text-sm font-semibold text-brand-navy" aria-expanded="false">
+    <button id="menuBtn" type="button" class="md:hidden text-sm font-semibold text-brand-navy" aria-expanded="false" aria-controls="mobileMenu">
       <span id="menuIconOpen">Menu</span><span id="menuIconClose" class="hidden">Close</span>
     </button>
   </div>
   <div id="mobileMenu" class="hidden md:hidden border-t border-brand-border bg-white px-6 py-4 flex flex-col gap-4">
+    <a href="test.html" class="text-sm font-semibold text-slate-600">5-Part Test</a>
     <a href="how-it-works.html" class="text-sm font-semibold text-slate-600">How it works</a>
-    <a href="philosophy.html" class="text-sm font-semibold text-slate-600">What makes Angora different</a>
+    <a href="index.html#pricing" class="text-sm font-semibold text-slate-600">Pricing</a>
+    <a href="philosophy.html" class="text-sm font-semibold text-slate-600">Method</a>
+    <a href="checklist.html" class="text-sm font-semibold text-slate-600">Checklist</a>
     <a href="book.html" class="text-sm font-semibold text-brand-navy">Book a conversation</a>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="relative bg-brand-navy text-white overflow-hidden">
   <div class="absolute inset-0 pointer-events-none">
     <div class="absolute -top-32 -left-32 w-[560px] h-[560px] rounded-full bg-brand-gold/15 blur-[130px]"></div>
     <div class="absolute top-1/3 -right-40 w-[620px] h-[620px] rounded-full bg-brand-navyHover/60 blur-[140px]"></div>
   </div>
-  <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28">
+  <div class="relative max-w-7xl mx-auto px-6 pt-16 pb-16 md:pt-20 md:pb-20">
     <p class="font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em] mb-7">Privacy</p>
     <h1 class="font-extrabold tracking-tight leading-[1.04] text-[clamp(2.6rem,7vw,5.5rem)] max-w-5xl">Privacy</h1>
     <p class="mt-7 text-lg md:text-xl text-white/80 max-w-4xl leading-relaxed">This page states what this site collects, what I do with it, and what I do not do.</p>
@@ -102,9 +83,9 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">What this site collects</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">This site has no forms, no analytics, and no cookies, so it does not ask you for any personal detail.</p>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">This site sets no cookies and runs no analytics. Test and checklist answers stay in your browser.</p>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">The site is hosted on GitHub Pages, and GitHub logs the IP address of each visit for security. I do not see those logs, and I do not use them.</p>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Pages also load type from Google Fonts and layout code from the Tailwind CDN, so those servers see a request when you visit.</p>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Pages load type from Google Fonts, so Google receives a request when you visit.</p>
     </div>
   </div>
 </section>
@@ -124,7 +105,7 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto px-6">
     <div class="max-w-4xl">
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Your data stays yours</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">Your data never trains AI models, and work I build for you stays yours.</p>
+      <p class="mt-6 text-lg text-slate-600 leading-relaxed">I do not use your work to train a model. If you click an email button, only the details shown in that email are sent.</p>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">I do not use your work to train a model, and I do not reuse it for another client.</p>
     </div>
   </div>
@@ -135,25 +116,27 @@ tailwind.config = {
     <div class="max-w-4xl">
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Questions</h2>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">Email <a href="mailto:matthew@angoraaiconsulting.com" class="text-brand-navy underline underline-offset-4 hover:text-brand-navyHover">matthew@angoraaiconsulting.com</a> with questions about this page.</p>
-      <p class="mt-6 text-sm text-slate-500 leading-relaxed">Last updated 4 December 2026.</p>
+      <p class="mt-6 text-sm text-slate-500 leading-relaxed">Last updated 6 December 2026.</p>
     </div>
   </div>
 </section>
 </main>
 
-<!-- Footer: same nav as header, plus contact, tagline, copyright. Privacy link added here; add it to the other pages' footers on apply. -->
 <footer class="bg-brand-navyDeep text-white/50 py-12 border-t border-white/10">
   <div class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-6">
     <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs font-semibold uppercase tracking-[0.14em]">
+      <a href="test.html" class="hover:text-brand-gold transition-colors">5-Part Test</a>
       <a href="how-it-works.html" class="hover:text-brand-gold transition-colors">How it works</a>
-      <a href="philosophy.html" class="hover:text-brand-gold transition-colors">What makes Angora different</a>
+      <a href="index.html#pricing" class="hover:text-brand-gold transition-colors">Pricing</a>
+      <a href="philosophy.html" class="hover:text-brand-gold transition-colors">Method</a>
+      <a href="checklist.html" class="hover:text-brand-gold transition-colors">Checklist</a>
       <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation</a>
       <a href="https://www.linkedin.com/company/angora-ai-consulting/" target="_blank" rel="noopener" class="hover:text-brand-gold transition-colors">LinkedIn</a>
       <a href="privacy.html" class="hover:text-brand-gold transition-colors">Privacy</a>
     </div>
     <p class="text-sm"><a href="mailto:matthew@angoraaiconsulting.com" class="hover:text-brand-gold transition-colors">matthew@angoraaiconsulting.com</a></p>
     <p class="font-mono text-brand-gold text-xs font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
-    <p class="text-xs">&copy; <span id="year">2026</span> Angora AI Consulting. All rights reserved.</p>
+    <p class="text-xs">&copy; <span id="year">2026</span> Angora AI Consulting LLC. All rights reserved.</p>
   </div>
 </footer>
 
@@ -182,7 +165,8 @@ tailwind.config = {
     }
     btn.addEventListener('click', function () { setOpen(menu.classList.contains('hidden')); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); btn.focus(); } });
+    window.matchMedia('(min-width: 768px)').addEventListener('change', function (e) { if (e.matches) setOpen(false); });
   })();
 </script>
 </body>
