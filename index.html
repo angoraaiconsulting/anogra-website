@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI for independent business owners | Angora AI Consulting</title>
-<meta name="description" content="Angora AI Consulting helps independent business owners put AI to work inside tools they already own, one back office workflow at a time. No new software.">
+<title>AI strategy for 20–100 person firms | Angora AI Consulting</title>
+<meta name="description" content="Angora AI Consulting helps 20–100 person consulting, engineering, and architecture firms get real work from the AI they already pay for, one workflow at a time.">
 <link rel="canonical" href="https://angoraaiconsulting.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Angora AI Consulting">
-<meta property="og:title" content="AI for independent business owners | Angora AI Consulting">
-<meta property="og:description" content="Angora AI Consulting helps independent business owners put AI to work inside tools they already own, one back office workflow at a time. No new software.">
+<meta property="og:title" content="AI strategy for 20–100 person firms | Angora AI Consulting">
+<meta property="og:description" content="Angora AI Consulting helps 20–100 person consulting, engineering, and architecture firms get real work from the AI they already pay for, one workflow at a time.">
 <meta property="og:url" content="https://angoraaiconsulting.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@ tailwind.config = {
           navyDeep: '#071A33',
           navyHover: '#133560',
           gold: '#BFA282',
-          goldDark: '#8F7150',
+          goldDark: '#7A5C36',
           goldLight: '#E8DFD5',
           bg: '#FAFBFC',
           section: '#F1F5F9',
@@ -44,9 +44,6 @@ tailwind.config = {
 <style>
   html { -webkit-font-smoothing: antialiased; }
   body { text-rendering: optimizeLegibility; }
-  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.22,1,.36,1), transform .8s cubic-bezier(.22,1,.36,1); }
-  .reveal.visible { opacity: 1; transform: none; }
-  .reveal-d1 { transition-delay: .1s; } .reveal-d2 { transition-delay: .2s; } .reveal-d3 { transition-delay: .3s; }
   .gold-rule { background: linear-gradient(90deg, transparent, #BFA282, transparent); height: 1px; }
   .faq-answer { max-height: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.22,1,.36,1); }
   .faq-item.open .faq-answer { max-height: 300px; }
@@ -65,7 +62,7 @@ tailwind.config = {
       "name": "Angora AI Consulting",
       "url": "https://angoraaiconsulting.com/",
       "email": "matthew@angoraaiconsulting.com",
-      "description": "Angora AI Consulting helps independent business owners put AI to work inside tools they already own, one back office workflow at a time. No new software.",
+      "description": "Angora AI Consulting helps 20–100 person consulting, engineering, and architecture firms get real work from the AI they already pay for, one workflow at a time.",
       "slogan": "making the exceptional accessible"
     },
     {
@@ -81,7 +78,7 @@ tailwind.config = {
 
 <!-- Announcement bar: the single action, same on every page -->
 <div class="bg-brand-navyDeep text-white text-center text-xs md:text-sm font-semibold tracking-wide py-2.5 px-6">
-  <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation: 30 minutes, independent business owners. Book now</a>
+  <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation: 30 minutes, for COOs and operations directors. Book now</a>
 </div>
 
 <!-- Header: one work link plus the action only -->
@@ -89,7 +86,7 @@ tailwind.config = {
   <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
     <a href="index.html"><img src="/angora-logo.jpg" alt="Angora AI Consulting" class="h-12 w-auto object-contain"></a>
     <nav class="hidden md:flex items-center gap-8">
-      <a href="margin-map.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">How it works</a>
+      <a href="how-it-works.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">How it works</a>
       <a href="book.html" class="bg-brand-navy text-white text-sm font-semibold rounded-full px-5 py-2.5 hover:bg-brand-navyHover transition-colors">Book a conversation</a>
     </nav>
     <button id="menuBtn" class="md:hidden text-sm font-semibold text-brand-navy" aria-expanded="false">
@@ -97,7 +94,7 @@ tailwind.config = {
     </button>
   </div>
   <div id="mobileMenu" class="hidden md:hidden border-t border-brand-border bg-white px-6 py-4 flex flex-col gap-4">
-    <a href="margin-map.html" class="text-sm font-semibold text-slate-600">How it works</a>
+    <a href="how-it-works.html" class="text-sm font-semibold text-slate-600">How it works</a>
     <a href="philosophy.html" class="text-sm font-semibold text-slate-600">What makes Angora different</a>
     <a href="book.html" class="text-sm font-semibold text-brand-navy">Book a conversation</a>
   </div>
@@ -111,22 +108,21 @@ tailwind.config = {
     <div class="absolute top-1/3 -right-40 w-[620px] h-[620px] rounded-full bg-brand-navyHover/60 blur-[140px]"></div>
   </div>
   <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28">
-    <p class="reveal font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em] mb-7">For independent business owners.</p>
-    <h1 class="reveal reveal-d1 font-extrabold tracking-tight leading-[1.04] text-[clamp(2.6rem,7vw,5.5rem)] max-w-5xl">You don't need new software, or a massive AI overhaul, to <span class="text-brand-gold">greatly improve daily operations.</span></h1>
-    <p class="reveal reveal-d2 mt-7 text-lg md:text-xl text-white/80 max-w-3xl leading-relaxed">With AI, a little can go a long way. Angora AI Consulting helps independent business owners put AI to work inside tools they already own, one back office workflow at a time.</p>
-    <p class="reveal reveal-d2 mt-6 font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
-    <div class="reveal reveal-d3 mt-10">
+    <p class="font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em] mb-7">For COOs and operations directors</p>
+    <h1 class="font-extrabold tracking-tight leading-[1.04] text-[clamp(2.6rem,7vw,5.5rem)] max-w-5xl">Put the AI you already pay for to work, <span class="text-brand-gold">one workflow at a time.</span></h1>
+    <p class="mt-7 text-lg md:text-xl text-white/80 max-w-4xl leading-relaxed">Angora helps 20–100 person consulting, engineering, and architecture firms get real work from the tools they already own. I start with one back-office task, measure it, build it inside your tools, and check it in live use. You talk to me on the call, and I tell you straight if AI can help with that task.</p>
+    <p class="mt-6 font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
+    <div class="mt-10">
       <a href="book.html" class="inline-block bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation</a>
       <p class="mt-4 text-white/70">Tell me the task you dread.</p>
       <p class="mt-3 text-sm text-white/60"><a href="checklist.html" class="underline underline-offset-4 hover:text-white">Prefer to look first? See the seven places the curve gets steep.</a></p>
     </div>
   </div>
 </section>
-
 <!-- Section 2: The task you dread -->
 <section class="bg-white py-20 md:py-28">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
+    <div class="max-w-4xl">
       <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Start here</p>
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">The task you dread</h2>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">Every back office has one. The job nobody wants, done the slow way, every week.</p>
@@ -142,10 +138,10 @@ tailwind.config = {
   </div>
 </section>
 
-<!-- Section 3: How the work runs (short version). id="process" kept so the calculator redirect target still lands. -->
+<!-- Section 3: How the work runs (short version). -->
 <section id="process" class="bg-brand-section py-20 md:py-28 border-y border-brand-border">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
+    <div class="max-w-4xl">
       <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">The work order</p>
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">How the work runs</h2>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">One workflow at a time. Map, then Build, then Care. No work that only a licensed professional can judge, no new platform, no whole company rebuild, no outcome promise.</p>
@@ -167,17 +163,59 @@ tailwind.config = {
         <p class="mt-3 text-slate-600 leading-relaxed">Care checks it and fixes it if it breaks, within scope.</p>
       </div>
     </div>
-    <div class="mt-12 max-w-3xl">
+    <div class="mt-12 max-w-4xl">
       <p class="text-lg text-slate-600 leading-relaxed">Every paid engagement starts with a Map. Start with a 30 minute conversation, then a Map.</p>
       <a href="book.html" class="inline-block mt-8 bg-brand-navy text-white font-semibold rounded-full px-7 py-3.5 hover:bg-brand-navyHover transition-colors">Book a 30 minute conversation</a>
     </div>
   </div>
 </section>
 
+<section id="pricing" class="bg-white py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="max-w-4xl">
+      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Pricing</p>
+      <h2 class="mt-3 text-4xl md:text-5xl font-extrabold tracking-tight text-brand-navy">What it costs</h2>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed">No surprises. You know the price before we talk.</p>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <div class="bg-brand-section rounded-2xl border border-brand-border p-8 flex flex-col">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Diagnostic</p>
+        <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">$1,500</p>
+        <p class="mt-2 text-sm font-semibold text-slate-600">One time, paid at booking.</p>
+        <p class="mt-5 text-lg font-bold leading-relaxed text-brand-navy">Five measures scored, with the dollar waste named.</p>
+        <div class="h-px bg-brand-border my-5"></div>
+        <p class="text-slate-600 leading-relaxed">You bring your AI invoices and your workflow. I score spend, use, workflows, check, and rules, and I write up what your AI spend returns.</p>
+        <p class="mt-3.5 text-slate-600 leading-relaxed">One 60 minute conversation, plus a written report and a walkthrough.</p>
+      </div>
+      <div class="bg-brand-section rounded-2xl border border-brand-border p-8 flex flex-col">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Core training</p>
+        <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">$4,900</p>
+        <p class="mt-2 text-sm font-semibold text-slate-600">One time. No new tools to buy.</p>
+        <p class="mt-5 text-lg font-bold leading-relaxed text-brand-navy">Your team learns to use the AI you already pay for.</p>
+        <div class="h-px bg-brand-border my-5"></div>
+        <p class="text-slate-600 leading-relaxed">Multi-session live training for your team, built around your firm's actual work.</p>
+        <p class="mt-3.5 text-slate-600 leading-relaxed">It ends with one workflow built for your firm and installed in your SOPs.</p>
+      </div>
+      <div class="bg-brand-section rounded-2xl border border-brand-border p-8 flex flex-col">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em]">Advisory</p>
+        <p class="mt-4 text-[44px] leading-none font-extrabold tracking-tight text-brand-navy">$490 <small class="text-xl font-bold text-slate-600">a month</small></p>
+        <p class="mt-2 text-sm font-semibold text-slate-600">Optional. Cancel anytime.</p>
+        <p class="mt-5 text-lg font-bold leading-relaxed text-brand-navy">Questions and ideas about the workflow, answered.</p>
+        <div class="h-px bg-brand-border my-5"></div>
+        <p class="text-slate-600 leading-relaxed">After the training, ask me anything about the workflow we installed.</p>
+        <p class="mt-3.5 text-slate-600 leading-relaxed">No contract. No minimum term.</p>
+      </div>
+    </div>
+    <div class="mt-12 text-center">
+      <p class="text-lg text-slate-600 leading-relaxed">If you are not sure which step fits, book the conversation and ask.</p>
+      <a href="mailto:matthew@angoraaiconsulting.com?subject=30%20minute%20conversation" class="inline-block mt-6 bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation</a>
+    </div>
+  </div>
+</section>
 <!-- Section 4: What happens on the conversation -->
 <section class="bg-brand-section py-20 md:py-28">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
+    <div class="max-w-4xl">
       <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">The conversation</p>
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">What happens on the conversation</h2>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">Bring the task you dread. No prep needed.</p>
@@ -188,10 +226,29 @@ tailwind.config = {
   </div>
 </section>
 
+<section class="bg-white py-20 md:py-28 border-t border-brand-border">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="flex flex-col md:flex-row gap-10 md:gap-14 md:items-start">
+      <img src="linkedin.jpg" alt="Matthew Easterday, Founder, Angora AI Consulting" class="w-40 h-40 md:w-52 md:h-52 rounded-2xl object-cover border border-brand-border shrink-0">
+      <div class="max-w-3xl">
+        <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Who you will talk to</p>
+        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Matthew Easterday</h2>
+        <p class="mt-3 text-lg font-semibold text-brand-navy">Founder, Angora AI Consulting</p>
+        <p class="mt-6 text-lg text-slate-600 leading-relaxed">I help 20–100 person consulting, engineering, architecture, and operations-heavy firms get real work out of the AI they already pay for.</p>
+        <div class="mt-5 flex items-center gap-4">
+          <p class="text-lg text-slate-600 leading-relaxed">I completed AI for Business through Wharton Online.</p>
+          <img src="5100c6ab53567ac92051b6dfeb8b2bd1.png" alt="Wharton Online — AI for Business" class="w-20 h-20 md:w-24 md:h-24 shrink-0">
+        </div>
+        <p class="mt-5 text-lg text-slate-600 leading-relaxed">You talk to me on the call.</p>
+        <a href="book.html" class="inline-block mt-8 text-lg font-semibold text-brand-navy underline underline-offset-4 hover:text-brand-navyHover transition-colors">Book a 30 minute conversation</a>
+      </div>
+    </div>
+  </div>
+</section>
 <!-- Section 5: Your data, short -->
 <section class="bg-white py-20 md:py-28">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
+    <div class="max-w-4xl">
       <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Your data</p>
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Your data stays yours.</h2>
       <p class="mt-6 text-lg text-slate-600 leading-relaxed">Your data never trains models. What I build for you stays yours.</p>
@@ -202,7 +259,7 @@ tailwind.config = {
 <!-- Section 6: FAQ, four only -->
 <section class="bg-brand-bg py-20 md:py-28 border-t border-brand-border">
   <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
+    <div class="max-w-4xl">
       <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Questions</p>
       <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">The hard questions, answered upfront.</h2>
       <div class="mt-12 space-y-4">
@@ -242,7 +299,7 @@ tailwind.config = {
 <!-- Section 7: Closing CTA -->
 <section class="relative bg-brand-navyDeep text-white py-20 md:py-28 overflow-hidden">
   <div class="max-w-7xl mx-auto px-6 text-center">
-    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight max-w-3xl mx-auto leading-tight">Thirty minutes. Tell me the task you dread, and I'll tell you straight whether AI can help with it.</h2>
+    <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight">Thirty minutes. Tell me the task you dread, and I'll tell you straight whether AI can help with it.</h2>
     <a href="book.html" class="inline-block mt-10 bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation</a>
   </div>
 </section>
@@ -252,9 +309,11 @@ tailwind.config = {
 <footer class="bg-brand-navyDeep text-white/50 py-12 border-t border-white/10">
   <div class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-6">
     <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs font-semibold uppercase tracking-[0.14em]">
-      <a href="margin-map.html" class="hover:text-brand-gold transition-colors">How it works</a>
+      <a href="how-it-works.html" class="hover:text-brand-gold transition-colors">How it works</a>
       <a href="philosophy.html" class="hover:text-brand-gold transition-colors">What makes Angora different</a>
       <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation</a>
+      <a href="https://www.linkedin.com/company/angora-ai-consulting/" target="_blank" rel="noopener" class="hover:text-brand-gold transition-colors">LinkedIn</a>
+      <a href="privacy.html" class="hover:text-brand-gold transition-colors">Privacy</a>
     </div>
     <p class="text-sm"><a href="mailto:matthew@angoraaiconsulting.com" class="hover:text-brand-gold transition-colors">matthew@angoraaiconsulting.com</a></p>
     <p class="font-mono text-brand-gold text-xs font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
@@ -263,12 +322,6 @@ tailwind.config = {
 </footer>
 
 <script>
-  // Reveal on scroll
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
   // FAQ toggle (one open at a time)
   document.querySelectorAll('.faq-toggle').forEach(btn => {
     btn.addEventListener('click', () => {

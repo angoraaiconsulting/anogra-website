@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,40 +11,6 @@
 <meta property="og:title" content="The Curse of the Curve Checklist | Angora AI Consulting">
 <meta property="og:description" content="Seven ways AI quietly eats hours instead of saving them. Check how many sound familiar, then bring the ones you checked to your 30 minute conversation.">
 <meta property="og:url" content="https://angoraaiconsulting.com/checklist.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
-      },
-      colors: {
-        brand: {
-          navy: '#0B2545',
-          navyDeep: '#071A33',
-          navyHover: '#133560',
-          gold: '#BFA282',
-          goldDark: '#8F7150',
-          goldLight: '#E8DFD5',
-          bg: '#FAFBFC',
-          section: '#F1F5F9',
-          card: '#FFFFFF',
-          border: '#E2E8F0',
-        }
-      }
-    }
-  }
-}
-</script>
-<style>
-  html { -webkit-font-smoothing: antialiased; }
-  body { text-rendering: optimizeLegibility; }
-</style>
 <meta property="og:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
@@ -57,153 +23,214 @@ tailwind.config = {
   "url": "https://angoraaiconsulting.com/checklist.html"
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 </head>
-<body class="bg-brand-bg text-slate-800 font-sans">
+<body>
 
-<!-- Announcement bar: the single action, same on every page -->
-<div class="bg-brand-navyDeep text-white text-center text-xs md:text-sm font-semibold tracking-wide py-2.5 px-6">
-  <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation: 30 minutes, independent business owners. Book now</a>
+<div class="announce">
+  <a href="book.html">Book a conversation: 30 minutes, for COOs and operations directors. Book now</a>
 </div>
 
-<!-- Header: one work link plus the action only. This page is not in nav: it is an email-asset page reached by direct link. -->
-<header id="nav" class="sticky top-0 z-50 bg-white/90 backdrop-blur-xl border-b border-brand-border/70 transition-shadow duration-300">
-  <div class="max-w-7xl mx-auto px-6 h-[76px] flex items-center justify-between">
-    <a href="index.html"><img src="/angora-logo.jpg" alt="Angora AI Consulting" class="h-12 w-auto object-contain"></a>
-    <nav class="hidden md:flex items-center gap-8">
-      <a href="margin-map.html" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition-colors">How it works</a>
-      <a href="book.html" class="bg-brand-navy text-white text-sm font-semibold rounded-full px-5 py-2.5 hover:bg-brand-navyHover transition-colors">Book a conversation</a>
+<header id="nav">
+  <div class="nav-inner">
+    <a href="index.html"><img src="angora-logo.jpg" alt="Angora AI Consulting"></a>
+    <nav class="desktop" aria-label="Main">
+      <a href="how-it-works.html">How it works</a>
+      <a href="book.html" class="btn-navy-sm">Book a conversation</a>
     </nav>
-    <button id="menuBtn" class="md:hidden text-sm font-semibold text-brand-navy" aria-expanded="false">
-      <span id="menuIconOpen">Menu</span><span id="menuIconClose" class="hidden">Close</span>
+    <button id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">
+      <span id="menuIconOpen">Menu</span><span id="menuIconClose" hidden>Close</span>
     </button>
   </div>
-  <div id="mobileMenu" class="hidden md:hidden border-t border-brand-border bg-white px-6 py-4 flex flex-col gap-4">
-    <a href="margin-map.html" class="text-sm font-semibold text-slate-600">How it works</a>
-    <a href="philosophy.html" class="text-sm font-semibold text-slate-600">What makes Angora different</a>
-    <a href="book.html" class="text-sm font-semibold text-brand-navy">Book a conversation</a>
+  <div id="mobileMenu">
+    <a href="how-it-works.html">How it works</a>
+    <a href="philosophy.html">What makes Angora different</a>
+    <a href="book.html" class="strong">Book a conversation</a>
   </div>
 </header>
 
 <main>
-<!-- Section 1: Intro. Every section on this page closes with the same conversation CTA. -->
-<section class="relative bg-brand-navy text-white overflow-hidden">
-  <div class="absolute inset-0 pointer-events-none">
-    <div class="absolute -top-32 -left-32 w-[560px] h-[560px] rounded-full bg-brand-gold/15 blur-[130px]"></div>
-    <div class="absolute top-1/3 -right-40 w-[620px] h-[620px] rounded-full bg-brand-navyHover/60 blur-[140px]"></div>
-  </div>
-  <div class="relative max-w-7xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28">
-    <div class="max-w-3xl">
-      <p class="font-mono text-brand-gold text-xs md:text-sm font-bold uppercase tracking-[0.3em] mb-7">Free checklist for independent owners</p>
-      <h1 class="font-extrabold tracking-tight leading-[1.04] text-[clamp(2.2rem,6vw,4rem)]">The Curse of the Curve</h1>
-      <p class="mt-7 text-lg md:text-xl text-white/80 leading-relaxed">A simple question can get a good answer in five minutes. Turning one-off answers into durable workflows takes sustained effort that busy teams often cannot spare from their day jobs. That gap is the curse.</p>
-      <p class="mt-5 text-lg text-white/80 leading-relaxed">Your team does not have to become AI consultants. This checklist surfaces where the curve gets steep for you.</p>
-      <a href="book.html" class="inline-block mt-10 bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation, tell me the task you dread.</a>
+<!-- Section 1: Intro. Copy unchanged from the live page. -->
+<section class="hero">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">Free checklist for independent owners</p>
+      <h1>The Curse of the Curve</h1>
+      <p class="lede">A simple question can get a good answer in five minutes. Turning one-off answers into durable workflows takes sustained effort that busy teams often cannot spare from their day jobs. That gap is the curse.</p>
+      <p class="lede">Your team does not have to become AI consultants. This checklist surfaces where the curve gets steep for you.</p>
+      <p style="margin-top:40px;"><a href="book.html" class="btn btn-gold">Book a 30 minute conversation, tell me the task you dread.</a></p>
     </div>
   </div>
 </section>
 
-<!-- Section 2: Why it happens -->
-<section class="bg-white py-20 md:py-28">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">Why it happens</p>
-      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">Why it happens</h2>
-      <p class="mt-6 text-lg text-slate-600 leading-relaxed">The learning curve has two phases. The first is easy to finish. The second is where teams stall.</p>
-      <div class="mt-10 space-y-8">
+<!-- Section 2: Why it happens. Copy unchanged from the live page. -->
+<section class="white light">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">Why it happens</p>
+      <h2>Why it happens</h2>
+      <p class="body-lg">The learning curve has two phases. The first is easy to finish. The second is where teams stall.</p>
+      <div class="stack">
         <div>
-          <h3 class="text-xl font-bold text-brand-navy">The magic</h3>
-          <p class="mt-2 text-lg text-slate-600 leading-relaxed">Anyone can get a good answer in five minutes. It is easy to assume the hard part is done. It is not. It has not started.</p>
+          <h3>The magic</h3>
+          <p>Anyone can get a good answer in five minutes. It is easy to assume the hard part is done. It is not. It has not started.</p>
         </div>
         <div>
-          <h3 class="text-xl font-bold text-brand-navy">The stall</h3>
-          <p class="mt-2 text-lg text-slate-600 leading-relaxed">Durable results take prompt systems, verification gates, documentation, ownership, and iteration. That is weeks of deliberate learning on top of an already full job. Many employees cannot fit it in. Not from laziness, from workload. This is where AI enablement often stalls.</p>
+          <h3>The stall</h3>
+          <p>Durable results take prompt systems, verification gates, documentation, ownership, and iteration. That is weeks of deliberate learning on top of an already full job. Many employees cannot fit it in. Not from laziness, from workload. This is where AI enablement often stalls.</p>
         </div>
         <div>
-          <h3 class="text-xl font-bold text-brand-navy">The discipline</h3>
-          <p class="mt-2 text-lg text-slate-600 leading-relaxed">Workflows that run the same way every time, with a check before anything counts. Someone has to climb the second curve.</p>
+          <h3>The discipline</h3>
+          <p>Workflows that run the same way every time, with a check before anything counts. Someone has to climb the second curve.</p>
         </div>
       </div>
-      <a href="book.html" class="inline-block mt-10 bg-brand-navy text-white font-semibold rounded-full px-7 py-3.5 hover:bg-brand-navyHover transition-colors">Book a 30 minute conversation, tell me the task you dread.</a>
+      <p class="cta-row"><a href="book.html" class="btn btn-navy">Book a 30 minute conversation, tell me the task you dread.</a></p>
     </div>
   </div>
 </section>
 
-<!-- Section 3: The seven places -->
-<section class="bg-brand-section py-20 md:py-28 border-y border-brand-border">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="max-w-3xl">
-      <p class="font-mono text-brand-goldDark text-xs font-bold uppercase tracking-[0.25em] mb-4">The checklist</p>
-      <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-brand-navy">The seven places the curve gets steep. Check each one that sounds familiar.</h2>
+<!-- Section 3: The seven places. H3 + paragraph + Fix copy verbatim from the live page. Checkboxes, live count, and result panel are new. -->
+<section class="grey light">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">The checklist</p>
+      <h2>The seven places the curve gets steep. Check each one that sounds familiar.</h2>
+      <p class="count-line" id="countLine" aria-live="polite">You have checked <span class="count-num" id="countNum">0 of 7</span> items so far.</p>
     </div>
-    <div class="mt-12 grid md:grid-cols-2 gap-6">
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <h3 class="text-xl font-bold text-brand-navy">Repeatability</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">Your best AI result could not be reproduced next week. Someone got a great output once. Nobody saved the prompt, nobody wrote the steps, and the magic never happened again. Fix: Save what worked. A result you cannot reproduce is luck, not a system.</p>
+
+    <div class="grid" id="checklistGrid">
+      <div class="card" data-item="Repeatability">
+        <label class="check-row"><input type="checkbox" data-item="Repeatability"><span>Sounds familiar</span></label>
+        <h3>Repeatability</h3>
+        <p>Your best AI result could not be reproduced next week. Someone got a great output once. Nobody saved the prompt, nobody wrote the steps, and the magic never happened again. <strong>Fix:</strong> Save what worked. A result you cannot reproduce is luck, not a system.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <h3 class="text-xl font-bold text-brand-navy">Capture</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">If the person who built it left, the workflow dies with them. The good prompts live in one person's head. When they are out sick or move on, the team loses that workflow and has to rebuild it. Fix: Write it down where the team can find it. If it is not written, the team cannot rely on it.</p>
+      <div class="card" data-item="Capture">
+        <label class="check-row"><input type="checkbox" data-item="Capture"><span>Sounds familiar</span></label>
+        <h3>Capture</h3>
+        <p>If the person who built it left, the workflow dies with them. The good prompts live in one person's head. When they are out sick or move on, the team loses that workflow and has to rebuild it. <strong>Fix:</strong> Write it down where the team can find it. If it is not written, the team cannot rely on it.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <h3 class="text-xl font-bold text-brand-navy">Verification</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">AI output reaches real decisions without a human checking it. Schedules, billing, staff assignments. The output looks right, so it goes out. Nobody confirmed it. Fix: Decide who reviews the output and when, before it counts.</p>
+      <div class="card" data-item="Verification">
+        <label class="check-row"><input type="checkbox" data-item="Verification"><span>Sounds familiar</span></label>
+        <h3>Verification</h3>
+        <p>AI output reaches real decisions without a human checking it. Schedules, billing, staff assignments. The output looks right, so it goes out. Nobody confirmed it. <strong>Fix:</strong> Decide who reviews the output and when, before it counts.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <h3 class="text-xl font-bold text-brand-navy">Sharing</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">Every department reinvents what another already solved. Scheduling prompts one way, billing another, HR a third. Nobody knows what is working two desks over. Fix: Collect the best prompts in the company and make them a shared starting point.</p>
+      <div class="card" data-item="Sharing">
+        <label class="check-row"><input type="checkbox" data-item="Sharing"><span>Sounds familiar</span></label>
+        <h3>Sharing</h3>
+        <p>Every department reinvents what another already solved. Scheduling prompts one way, billing another, HR a third. Nobody knows what is working two desks over. <strong>Fix:</strong> Collect the best prompts in the company and make them a shared starting point.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <h3 class="text-xl font-bold text-brand-navy">Ownership</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">When a workflow breaks, fixing it is nobody's job. It worked in March. Something changed in June. Nobody noticed until the errors piled up. Fix: Name an owner. Someone's job is to notice and fix it.</p>
+      <div class="card" data-item="Ownership">
+        <label class="check-row"><input type="checkbox" data-item="Ownership"><span>Sounds familiar</span></label>
+        <h3>Ownership</h3>
+        <p>When a workflow breaks, fixing it is nobody's job. It worked in March. Something changed in June. Nobody noticed until the errors piled up. <strong>Fix:</strong> Name an owner. Someone's job is to notice and fix it.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8">
-        <h3 class="text-xl font-bold text-brand-navy">Boundaries</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">You have not written down where to be careful with AI. So the team may avoid AI entirely or use it where they should not. Both can cost time and trust. Fix: Write the do-not-automate list first. Decisions that need a professional's judgment, and records that must be right the first time. The boundary is what makes the rest safer to build.</p>
+      <div class="card" data-item="Boundaries">
+        <label class="check-row"><input type="checkbox" data-item="Boundaries"><span>Sounds familiar</span></label>
+        <h3>Boundaries</h3>
+        <p>You have not written down where to be careful with AI. So the team may avoid AI entirely or use it where they should not. Both can cost time and trust. <strong>Fix:</strong> Write the do-not-automate list first. Decisions that need a professional's judgment, and records that must be right the first time. The boundary is what makes the rest safer to build.</p>
       </div>
-      <div class="bg-white rounded-2xl border border-brand-border p-8 md:col-span-2">
-        <h3 class="text-xl font-bold text-brand-navy">Tool discipline</h3>
-        <p class="mt-3 text-slate-600 leading-relaxed">You are paying for AI tools with no workflow assigned to them. Licenses keep renewing, even when no one can point to the workflow each tool runs. Fix: Match each tool to a real workflow, or question whether to keep it. The tool is the last decision, not the first.</p>
+      <div class="card wide" data-item="Tool discipline">
+        <label class="check-row"><input type="checkbox" data-item="Tool discipline"><span>Sounds familiar</span></label>
+        <h3>Tool discipline</h3>
+        <p>You are paying for AI tools with no workflow assigned to them. Licenses keep renewing, even when no one can point to the workflow each tool runs. <strong>Fix:</strong> Match each tool to a real workflow, or question whether to keep it. The tool is the last decision, not the first.</p>
       </div>
     </div>
-    <div class="mt-12 max-w-3xl">
-      <p class="text-lg text-slate-600 leading-relaxed">Check each one that sounds familiar, then bring the ones you checked to your 30 minute conversation. No score. These are discussion starters, not a diagnosis.</p>
-      <a href="book.html" class="inline-block mt-8 bg-brand-navy text-white font-semibold rounded-full px-7 py-3.5 hover:bg-brand-navyHover transition-colors">Book a 30 minute conversation, tell me the task you dread.</a>
+
+    <div class="result" id="resultPanel" aria-live="polite">
+      <p class="eyebrow">Your result</p>
+      <p class="result-text" id="resultText">Nothing on this list sounds familiar yet, so your AI use may already run on clear written routines. Take the five-part test to check your firm in two minutes, then bring your score to the conversation.</p>
+      <div class="result-links">
+        <a href="test.html" class="btn btn-gold">Take the 5-Part AI Strategy Test</a>
+        <a href="book.html" class="btn-outline">Book a 30 minute conversation</a>
+        <button type="button" class="btn btn-ghost" id="clearBtn" style="color:#fff;">Clear all checks</button>
+      </div>
+    </div>
+
+    <div class="narrow" style="margin-top:48px;">
+      <p class="body-lg">Your count updates as you check each item, and the result above changes with it. Bring the items you checked to your 30 minute conversation, and name the one that costs the most time.</p>
+      <p class="cta-row"><a href="book.html" class="btn btn-navy">Book a 30 minute conversation, tell me the task you dread.</a></p>
     </div>
   </div>
 </section>
 
-<!-- Section 4: Closing -->
-<section class="relative bg-brand-navyDeep text-white py-20 md:py-28 overflow-hidden">
-  <div class="max-w-7xl mx-auto px-6 text-center">
-    <div class="max-w-3xl mx-auto">
-      <p class="text-lg md:text-xl text-white/80 leading-relaxed">The fix is not a better tool. It is turning one-off wins into workflows that run the same way each time, with a check before anything counts.</p>
-      <p class="mt-5 text-lg md:text-xl text-white/80 leading-relaxed">Your team does not have to climb the second curve alone.</p>
-      <a href="book.html" class="inline-block mt-10 bg-brand-gold text-brand-navyDeep font-semibold rounded-full px-8 py-4 hover:bg-brand-goldLight transition-colors">Book a 30 minute conversation, tell me the task you dread.</a>
+<!-- Section 4: Closing. Copy unchanged from the live page. -->
+<section class="closing">
+  <div class="wrap">
+    <div class="narrow" style="margin:0 auto;">
+      <p>The fix is not a better tool. It is turning one-off wins into workflows that run the same way each time, with a check before anything counts.</p>
+      <p>Your team does not have to climb the second curve alone.</p>
+      <p style="margin-top:40px;"><a href="book.html" class="btn btn-gold">Book a 30 minute conversation, tell me the task you dread.</a></p>
     </div>
   </div>
 </section>
 </main>
 
-<!-- Footer: same nav as header, plus contact, tagline, copyright. No Proof link here. -->
-<footer class="bg-brand-navyDeep text-white/50 py-12 border-t border-white/10">
-  <div class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-6">
-    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs font-semibold uppercase tracking-[0.14em]">
-      <a href="margin-map.html" class="hover:text-brand-gold transition-colors">How it works</a>
-      <a href="philosophy.html" class="hover:text-brand-gold transition-colors">What makes Angora different</a>
-      <a href="book.html" class="hover:text-brand-gold transition-colors">Book a conversation</a>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-links">
+      <a href="how-it-works.html">How it works</a>
+      <a href="philosophy.html">What makes Angora different</a>
+      <a href="book.html">Book a conversation</a>
+      <a href="https://www.linkedin.com/company/angora-ai-consulting/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="privacy.html">Privacy</a>
     </div>
-    <p class="text-sm"><a href="mailto:matthew@angoraaiconsulting.com" class="hover:text-brand-gold transition-colors">matthew@angoraaiconsulting.com</a></p>
-    <p class="font-mono text-brand-gold text-xs font-bold uppercase tracking-[0.3em]">Making the exceptional accessible</p>
-    <p class="text-xs">&copy; <span id="year">2026</span> Angora AI Consulting. All rights reserved.</p>
+    <p class="mail"><a href="mailto:matthew@angoraaiconsulting.com">matthew@angoraaiconsulting.com</a></p>
+    <p class="slogan">Making the exceptional accessible</p>
+    <p class="copy">&copy; <span id="year">2026</span> Angora AI Consulting. All rights reserved.</p>
   </div>
 </footer>
 
 <script>
-  // Nav shadow on scroll
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('shadow-lg', window.scrollY > 10);
-  }, { passive: true });
+  // Checklist interactivity: live count + result line. Client-side only, nothing is sent anywhere.
+  (function () {
+    var boxes = Array.prototype.slice.call(document.querySelectorAll('#checklistGrid input[type="checkbox"]'));
+    var countNum = document.getElementById('countNum');
+    var resultText = document.getElementById('resultText');
+    var clearBtn = document.getElementById('clearBtn');
+
+    var RESULTS = {
+      0: 'Nothing on this list sounds familiar yet, so your AI use may already run on clear written routines. Take the five-part test to check your firm in two minutes, then bring your score to the conversation.',
+      low: 'A few of these sound familiar, and each one points to a workflow that needs a written routine. Bring the items you checked to your 30 minute conversation, and name the one that costs the most time.',
+      mid: 'Most of these sound familiar, which means your team is likely fixing the same problems by hand. Take the five-part test next, then bring your score to a 30 minute conversation.',
+      all: 'Every item on this list sounds familiar, so your AI use is running without written routines. Book a 30 minute conversation and bring this list with you, starting with the item that costs the most time.'
+    };
+
+    function update() {
+      var checked = boxes.filter(function (b) { return b.checked; });
+      var n = checked.length;
+      countNum.textContent = n + ' of 7';
+      var text;
+      if (n === 0) text = RESULTS[0];
+      else if (n <= 3) text = RESULTS.low;
+      else if (n <= 6) text = RESULTS.mid;
+      else text = RESULTS.all;
+      resultText.textContent = text;
+      boxes.forEach(function (b) {
+        b.closest('.card').classList.toggle('checked', b.checked);
+      });
+    }
+
+    boxes.forEach(function (b) { b.addEventListener('change', update); });
+
+    // Clicking a card (outside the label) toggles its checkbox too.
+    document.querySelectorAll('#checklistGrid .card').forEach(function (card) {
+      card.addEventListener('click', function (e) {
+        if (e.target.closest('label, input, a')) return;
+        var box = card.querySelector('input[type="checkbox"]');
+        box.checked = !box.checked;
+        update();
+      });
+    });
+
+    clearBtn.addEventListener('click', function () {
+      boxes.forEach(function (b) { b.checked = false; });
+      update();
+    });
+
+    update();
+  })();
 
   // Footer year
   document.getElementById('year').textContent = new Date().getFullYear();
@@ -216,12 +243,12 @@ tailwind.config = {
     var iconOpen = document.getElementById('menuIconOpen');
     var iconClose = document.getElementById('menuIconClose');
     function setOpen(open) {
-      menu.classList.toggle('hidden', !open);
-      iconOpen.classList.toggle('hidden', open);
-      iconClose.classList.toggle('hidden', !open);
+      menu.classList.toggle('open', open);
+      iconOpen.hidden = open;
+      iconClose.hidden = !open;
       btn.setAttribute('aria-expanded', String(open));
     }
-    btn.addEventListener('click', function () { setOpen(menu.classList.contains('hidden')); });
+    btn.addEventListener('click', function () { setOpen(!menu.classList.contains('open')); });
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
   })();
