@@ -4,30 +4,32 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0B2545">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>Seven Workflow Checks | Angora AI Consulting</title>
-<meta name="description" content="Seven checks for repeated work, missing owners, and unchecked output. Check each statement that matches your firm.">
+<title>Seven AI Workflow Checks for Operations Leaders | Angora AI Consulting</title>
+<meta name="description" content="Seven checks for repeated work, missing owners, unchecked output, and unused seats. Built for COOs and operations directors.">
 <link rel="canonical" href="https://angoraaiconsulting.com/checklist.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Angora AI Consulting">
-<meta property="og:title" content="Seven Workflow Checks | Angora AI Consulting">
-<meta property="og:description" content="Seven checks for repeated work, missing owners, and unchecked output. Check each statement that matches your firm.">
+<meta property="og:title" content="Seven AI Workflow Checks for Operations Leaders | Angora AI Consulting">
+<meta property="og:description" content="Seven checks for repeated work, missing owners, unchecked output, and unused seats. Built for COOs and operations directors.">
 <meta property="og:url" content="https://angoraaiconsulting.com/checklist.html">
 <meta property="og:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
 <meta property="og:image:width" content="640">
 <meta property="og:image:height" content="535">
 <meta property="og:image:alt" content="Angora AI Consulting logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Seven Workflow Checks | Angora AI Consulting">
-<meta name="twitter:description" content="Seven checks for repeated work, missing owners, and unchecked output. Check each statement that matches your firm.">
+<meta name="twitter:title" content="Seven AI Workflow Checks for Operations Leaders | Angora AI Consulting">
+<meta name="twitter:description" content="Seven checks for repeated work, missing owners, unchecked output, and unused seats. Built for COOs and operations directors.">
 <meta name="twitter:image" content="https://angoraaiconsulting.com/angora-logo.jpg">
 <meta name="twitter:image:alt" content="Angora AI Consulting logo">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Seven Workflow Checks",
-  "description": "Seven checks for repeated work, missing owners, and unchecked output. Check each statement that matches your firm.",
+  "name": "Seven AI Workflow Checks for Operations Leaders",
+  "description": "Seven checks for repeated work, missing owners, unchecked output, and unused seats. Built for COOs and operations directors.",
   "url": "https://angoraaiconsulting.com/checklist.html"
 }
 </script>
@@ -96,7 +98,7 @@
   .card:hover { border-color:var(--gold); }
   .card.checked { border-color:var(--navy); box-shadow:0 0 0 1px var(--navy); }
   .card:focus-within { outline:3px solid var(--gold); outline-offset:2px; }
-  .check-row { display:flex; align-items:center; gap:12px; margin-bottom:16px; }
+  .check-row { display:flex; align-items:center; gap:12px; margin-bottom:calc(16px + env(safe-area-inset-bottom)); }
   .check-row input[type="checkbox"] { appearance:none; -webkit-appearance:none; width:28px; height:28px; min-width:28px; border:2px solid var(--navy); border-radius:6px; background:#fff; cursor:pointer; position:relative; margin:0; }
   .check-row input[type="checkbox"]:checked { background:var(--navy); }
   .check-row input[type="checkbox"]:checked::after { content:""; position:absolute; left:8px; top:3px; width:6px; height:13px; border:solid #fff; border-width:0 3px 3px 0; transform:rotate(45deg); }
@@ -142,6 +144,8 @@
     .result { padding:24px; }
   }
 
+  .mobile-cta { display:none; }
+  @media (max-width:767px) { .mobile-cta { display:block; visibility:hidden; opacity:0; pointer-events:none; transform:translateY(16px); transition:opacity .2s ease, transform .2s ease; } .mobile-cta.mobile-cta-visible { visibility:visible; opacity:1; pointer-events:auto; transform:none; } .mobile-cta { position:fixed; left:16px; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); z-index:40; text-align:center; background:var(--gold); color:var(--navy-deep); font-weight:800; text-decoration:none; border-radius:999px; padding:16px 24px; box-shadow:0 18px 40px rgba(7,26,51,.28); } body { padding-bottom:84px; } }
   .skip-link { position:absolute; left:-9999px; top:0; z-index:60; background:#fff; color:var(--navy); padding:10px 16px; font-weight:700; }
   .skip-link:focus { left:16px; top:16px; }
   a:focus-visible, button:focus-visible { outline:3px solid var(--gold-dark); outline-offset:3px; }
@@ -151,6 +155,7 @@
   @media (min-width:768px) { #mobileMenu { display:none !important; } }
   @media (max-width:767px) { .eyebrow { letter-spacing:.12em; } .brand-name { font-size:15px; } }
   @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; } }
+  #checklist { scroll-margin-top:92px; }
 </style>
 </head>
 <body>
@@ -159,7 +164,7 @@
 <div class="announce"><a href="test.html">Free 5-Part Test. Two minutes.</a></div>
 <header id="nav">
   <div class="nav-inner">
-    <a class="brand-lockup" href="/" aria-label="Angora AI Consulting home"><img src="angora-logo.jpg" alt="" width="640" height="535"><span class="brand-name">Angora AI Consulting</span></a>
+    <a class="brand-lockup" href="/" aria-label="Angora AI Consulting home"><img src="angora-logo.jpg" alt="" width="640" height="535" fetchpriority="high" decoding="async"><span class="brand-name">Angora AI Consulting</span></a>
     <nav class="desktop" aria-label="Main">
       <a href="test.html">5-Part Test</a>
       <a href="how-it-works.html">How it works</a>
@@ -384,6 +389,16 @@
     menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); btn.focus(); } });
     window.matchMedia('(min-width: 768px)').addEventListener('change', function (e) { if (e.matches) setOpen(false); });
+  })();
+</script>
+<a id="mobileCta" class="mobile-cta" href="test.html">Take the 2-minute test</a>
+<script>
+  (function () {
+    var cta = document.getElementById('mobileCta');
+    if (!cta) return;
+    function update() { var nearBottom = window.scrollY + window.innerHeight > document.documentElement.scrollHeight - 500; cta.classList.toggle('mobile-cta-visible', window.scrollY > 700 && !nearBottom); }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
   })();
 </script>
 </body>
