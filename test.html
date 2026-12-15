@@ -6,8 +6,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#0B2545">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="/favicon.ppm" type="image/x-portable-pixmap" sizes="96x96">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/angora-logo.jpg" type="image/jpeg" sizes="640x535">
 <link rel="apple-touch-icon" href="/angora-logo.jpg">
 <link rel="manifest" href="/site.webmanifest">
 <title>Free 5-Part AI Strategy Test | Angora AI Consulting</title>
@@ -189,7 +189,7 @@
       <a href="test.html" aria-current="page">5-Part Test</a>
       <a href="how-it-works.html">How it works</a>
       <a href="index.html#pricing">Pricing</a>
-      <a href="book.html" class="btn-navy-sm">Book a conversation</a>
+      <a href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20-%20New%20Year%2C%20New%20You%20Special&body=CLAIM%0A%0AWorkflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20it%20eats%20each%20week%3A%0AOne%20evening%20time%20that%20works%2C%20with%20time%20zone%3A%0A" class="btn-navy-sm">Reply CLAIM</a>
     </nav>
     <button id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu">
       <span id="menuIconOpen">Menu</span><span id="menuIconClose" hidden>Close</span>
@@ -199,9 +199,7 @@
     <a href="test.html" aria-current="page">5-Part Test</a>
     <a href="how-it-works.html">How it works</a>
     <a href="index.html#pricing">Pricing</a>
-    <a href="philosophy.html">Method</a>
-    <a href="checklist.html">Checklist</a>
-    <a href="book.html" class="strong">Book a conversation</a>
+    <a href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20-%20New%20Year%2C%20New%20You%20Special&body=CLAIM%0A%0AWorkflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20it%20eats%20each%20week%3A%0AOne%20evening%20time%20that%20works%2C%20with%20time%20zone%3A%0A" class="strong">Reply CLAIM</a>
   </div>
 </header>
 
@@ -293,10 +291,10 @@
         <p class="result-score" id="resultScore">Your score: 0 of 5</p>
         <p class="result-band" id="resultBand"></p>
         <p class="result-text" id="resultText"></p>
-        <p class="result-note" id="resultNote">Bring this score to the fit call. We turn the weakest answer into the first workflow.</p>
+        <p class="result-note" id="resultNote">Bring this score and the workflow that eats the most staff time.</p>
         <div class="result-links">
-          <a href="mailto:matthew@angoraaiconsulting.com?subject=30%20Minute%20Conversation%20Request" class="btn btn-gold" id="bookCta">Email my score and book</a>
-          <a href="checklist.html" class="btn-outline">See the seven workflow checks</a>
+          <a href="mailto:matthew@angoraaiconsulting.com?subject=30%20Minute%20Conversation%20Request" class="btn btn-gold" id="bookCta">Reply CLAIM with my score</a>
+          
           <button type="button" class="btn btn-ghost" id="copyBtn" style="color:#fff;">Copy my result</button>
           <button type="button" class="btn btn-ghost" id="printBtn" style="color:#fff;">Print my result</button>
           <button type="button" class="btn btn-ghost" id="clearBtn" style="color:#fff;">Clear my answers</button>
@@ -311,7 +309,7 @@
   <div class="wrap">
     <div class="narrow" style="margin:0 auto;">
       <p>Your score shows which parts of your plan are written and checked. Bring the score and the question your firm could not answer.</p>
-      <p style="margin-top:40px;"><a href="book.html" class="btn btn-gold" id="closingBookCta">Book a 30-minute conversation</a></p>
+      <p style="margin-top:40px;"><a href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20-%20New%20Year%2C%20New%20You%20Special&body=CLAIM%0A%0AWorkflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20it%20eats%20each%20week%3A%0AOne%20evening%20time%20that%20works%2C%20with%20time%20zone%3A%0A" class="btn btn-gold" id="closingBookCta">Reply CLAIM</a></p>
     </div>
   </div>
 </section>
@@ -323,9 +321,7 @@
       <a href="test.html">5-Part Test</a>
       <a href="how-it-works.html">How it works</a>
       <a href="index.html#pricing">Pricing</a>
-      <a href="philosophy.html">Method</a>
-      <a href="checklist.html">Checklist</a>
-      <a href="book.html">Book a conversation</a>
+      <a href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20-%20New%20Year%2C%20New%20You%20Special&body=CLAIM%0A%0AWorkflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20it%20eats%20each%20week%3A%0AOne%20evening%20time%20that%20works%2C%20with%20time%20zone%3A%0A">Reply CLAIM</a>
       <a href="https://www.linkedin.com/company/angora-ai-consulting/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="privacy.html">Privacy</a>
       <a href="terms.html">Terms</a>
@@ -346,7 +342,7 @@
   //   The band shows only once all five questions are answered.
   (function () {
     var BOOK_BASE = 'mailto:matthew@angoraaiconsulting.com';
-    var BOOK_SUBJECT = '30-Minute Conversation Request';
+    var BOOK_SUBJECT = 'CLAIM - New Year, New You Special';
     var answers = { q1: null, q2: null, q3: null, q4: null, q5: null };
 
     var scoreNum = document.getElementById('scoreNum');
@@ -363,7 +359,7 @@
     var BANDS = {
       low:  { band: 'No written plan yet.',  text: 'Your answers show missing parts in the written plan or human check. Bring your score to a 30-minute fit conversation, or reply CLAIM with the workflow that eats the most staff time.' },
       mid:  { band: 'A start.',      text: 'Some parts of your plan are in place, and the rest are missing. Bring your score to a 30-minute fit conversation, or reply CLAIM with the workflow that eats the most staff time.' },
-      high: { band: 'A plan with a check.', text: 'Most parts of your plan are written and checked. Book a conversation only if one workflow still costs more time than it should.' }
+      high: { band: 'A plan with a check.', text: 'Most parts of your plan are written and checked. Reply CLAIM if one workflow still eats senior time every week.' }
     };
 
     function score() {
