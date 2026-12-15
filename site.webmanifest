@@ -1,0 +1,11 @@
+{
+  "name": "Angora AI Consulting",
+  "short_name": "Angora",
+  "icons": [
+    {"src": "/favicon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "/angora-logo.jpg", "sizes": "640x535", "type": "image/jpeg", "purpose": "any"}
+  ],
+  "theme_color": "#0B2545",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
