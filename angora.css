@@ -370,3 +370,21 @@ footer a{display:inline-block;padding:6px 0}
  input[type=range]{min-height:44px;width:100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Audit fixes: focus contrast, targets, mobile offer-first */
+html{scroll-padding-top:90px}
+:focus-visible{outline:3px solid var(--goldd);outline-offset:3px}
+.hero :focus-visible,.page-hero :focus-visible,.guar :focus-visible,.final :focus-visible,.wait :focus-visible,.topbar :focus-visible,footer :focus-visible,.mobile-cta :focus-visible{outline-color:var(--gold)}
+.micro a,.prose a,.fine a{text-decoration:underline;text-underline-offset:3px}
+.topbar a,footer a{display:inline-flex;align-items:center;min-height:44px}
+.copy-email{padding:12px 4px}
+.calc input[type=range]{height:44px}
+#offer-card,#offer{scroll-margin-top:96px}
+@media(max-width:760px){
+ html{scroll-padding-bottom:110px}
+ .hero .offer{order:4;margin-top:28px}
+ .hero-cta{order:5;margin-top:24px}.hero .cta-micro{order:6}.hero .trustline{order:7}
+ .hero-cta .btn.gold{display:none}
+ .mobile-cta{padding:10px 10px 10px 18px}
+ .mobile-cta .s{white-space:nowrap}
+}
