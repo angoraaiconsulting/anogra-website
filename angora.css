@@ -198,3 +198,18 @@ footer a:hover{color:var(--gold)}
  .hero-cta .btn{width:auto;flex:1 1 100%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Cost of waiting + understated founder */
+.wait{background:var(--deep);color:#fff}.wait h2{color:#fff}.wait .lede{color:#cbd6e6}.wait .no{color:var(--gold)}
+.waitgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+.calc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);padding:30px}
+.calc label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#dbe4f0;margin:22px 0 8px}.calc label:first-child{margin-top:0}
+.calc output{float:right;color:var(--gold);font-family:"JetBrains Mono",monospace}
+.calc input[type=range]{width:100%;accent-color:var(--gold)}
+.calc-out{border-top:1px solid rgba(255,255,255,.2);margin-top:26px;padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.calc-out b{display:block;font-family:Fraunces,serif;font-size:38px;line-height:1;color:#fff}.calc-out span{font-size:13px;color:#cbd6e6}
+.waitpoints{list-style:none;padding:0;margin:34px 0 0}.waitpoints li{padding:20px 0;border-top:1px solid rgba(255,255,255,.16);color:#dbe4f0}.waitpoints b{color:#fff}
+.founder-quiet{grid-template-columns:220px 1fr;gap:56px}.founder-quiet .ph img{filter:grayscale(100%)}.founder-quiet h2{font-size:clamp(30px,4vw,44px)}
+.founder-note{max-width:62ch;color:var(--mut);font-size:17px;line-height:1.65}.founder-note b{color:var(--navy)}
+.cred-quiet{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}.cred-quiet b{color:var(--navy)}
+@media(max-width:820px){.waitgrid,.founder-quiet{grid-template-columns:1fr}.founder-quiet .ph{max-width:220px}.calc-out b{font-size:32px}}
