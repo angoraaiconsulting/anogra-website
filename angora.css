@@ -241,11 +241,16 @@ nav.main a:not(.btn):hover:after{width:100%}
 @keyframes faqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media(max-width:760px){.topbar{font-size:12px;padding:9px 14px}.hero h1{font-size:44px}.strip .wrap{grid-template-columns:1fr 1fr}.strip div{padding:20px 14px 20px 0}.mobile-cta{bottom:calc(12px + env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.js .bar{transform:none}*{animation:none!important}}
-[id]{scroll-margin-top:96px}
-h2{text-wrap:balance}.lede{text-wrap:pretty}
-.calc-out b,.offer .price .now,.split td:last-child{font-variant-numeric:tabular-nums lining-nums}
-.step .n{color:var(--goldd)}
-.sec-head{grid-template-columns:190px 1fr}.sec-head .no{white-space:nowrap}
-.brand img{mix-blend-mode:multiply}
-.reveal{transform:translateY(14px);transition-duration:.55s}
-@media(max-width:760px){.brand small{display:none}.sec-head{grid-template-columns:1fr}.hero .lede{font-size:17px}}
+
+/* Founder letter: text-led editorial, no badge grid */
+.founder-letter{padding:96px 0}
+.fl-grid{display:grid;grid-template-columns:250px minmax(0,680px);gap:72px;justify-content:center}
+.fl-meta{padding-top:8px}
+.fl-place{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;line-height:1.7;color:var(--mut);letter-spacing:.02em}
+.fl-lede{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3.2vw,36px);line-height:1.32;font-weight:500;color:var(--navy);letter-spacing:-.01em;text-wrap:balance}
+.fl-body>p:not(.fl-lede){margin-top:26px;font-size:17px;line-height:1.7;color:var(--mut);max-width:58ch}
+.fl-sign{margin-top:40px;padding-top:26px;border-top:1px solid var(--line);display:flex;align-items:center;gap:16px}
+.fl-sign img{width:52px;height:52px;border-radius:50%;object-fit:cover;filter:grayscale(100%)}
+.fl-sign p{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mut)}
+.fl-name{font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:600;color:var(--navy)}
+@media(max-width:820px){.founder-letter{padding:64px 0}.fl-grid{grid-template-columns:1fr;gap:30px}.fl-place{margin-top:14px;padding-top:14px}}
