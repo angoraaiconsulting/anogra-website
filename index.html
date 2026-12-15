@@ -36,6 +36,7 @@ h1 .gold{color:var(--gold)}
 h1 .dim{color:#5f7195}
 .lede{font-size:clamp(18px,2.4vw,22px);color:var(--mut);max-width:640px}
 .lede b{color:#fff}
+.herobullets{list-style:none;margin-top:24px;display:grid;gap:9px;color:#c7d3ea;font-size:16px}
 .herocta{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:36px 0 14px}
 .micro{font-size:14px;color:var(--mut)}
 .micro b{color:var(--green)}
@@ -102,6 +103,9 @@ details p{color:var(--mut);margin-top:12px;max-width:760px}
 footer{border-top:1px solid var(--line);padding:38px 0 110px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer a{text-decoration:none;margin-right:22px}
+.claimcard{margin-top:26px;background:#f7f9fd;color:#101a2e;border-radius:20px;overflow:hidden;max-width:640px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.claimhead{background:#e7edf7;padding:12px 18px;display:flex;gap:7px;align-items:center;font-size:13px;color:#5a6b8c}.claimhead span{width:11px;height:11px;border-radius:50%;background:#c3cede}.claimhead b{margin-left:8px}
+.claimbody{padding:20px 22px;font-size:15px}.claimbody p{margin-bottom:8px}.claimbody p span{color:#7a8aa8;font-weight:700}.claimlines{border-top:1px solid #dde5f2;margin-top:14px;padding-top:14px}.claimlines em{color:#9a6b1e;font-style:normal;font-weight:700}.claimnote{color:#5a6b8c;font-size:13px;margin-top:12px}
 .sticky{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;display:none;background:rgba(10,20,40,.94);backdrop-filter:blur(14px);border:1px solid rgba(232,192,122,.4);border-radius:20px;padding:14px 16px;align-items:center;justify-content:space-between;gap:14px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .sticky b{font-size:16px}
 .sticky span{display:block;color:var(--mut);font-size:12px}
@@ -115,6 +119,9 @@ footer a{text-decoration:none;margin-right:22px}
 .steps,.riskgrid,.sliders{grid-template-columns:1fr}
 .founder{flex-direction:column;align-items:flex-start}
 section{padding:60px 0}
+.claimcard{margin-top:26px;background:#f7f9fd;color:#101a2e;border-radius:20px;overflow:hidden;max-width:640px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.claimhead{background:#e7edf7;padding:12px 18px;display:flex;gap:7px;align-items:center;font-size:13px;color:#5a6b8c}.claimhead span{width:11px;height:11px;border-radius:50%;background:#c3cede}.claimhead b{margin-left:8px}
+.claimbody{padding:20px 22px;font-size:15px}.claimbody p{margin-bottom:8px}.claimbody p span{color:#7a8aa8;font-weight:700}.claimlines{border-top:1px solid #dde5f2;margin-top:14px;padding-top:14px}.claimlines em{color:#9a6b1e;font-style:normal;font-weight:700}.claimnote{color:#5a6b8c;font-size:13px;margin-top:12px}
 .sticky{display:flex}
 .card,.step,.riskcard,.calc{padding:26px 22px}
 }
@@ -124,7 +131,6 @@ section{padding:60px 0}
 <nav><div class="wrap">
 <a class="brand" href="/"><img src="favicon.png" alt="">Angora AI Consulting</a>
 <div class="navlinks">
-<a href="#math">The math</a><a href="#how">How it works</a><a href="#guarantee">Guarantee</a>
 <a class="btn small" href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20—%20New%20Year%2C%20New%20You&body=Workflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20per%20week%20it%20takes%3A%0AOne%20evening%20time%20that%20works%3A">Claim a January start</a>
 </div></div></nav>
 
@@ -132,16 +138,22 @@ section{padding:60px 0}
 <span class="pill"><i></i>New Year, New You · 3 January starts</span>
 <h1>Your AI licenses aren't the problem. <span class="dim">Your workflow is.</span></h1>
 <p class="lede">I rebuild <b>one costly repeat workflow</b> inside the tools your firm already pays for, train your staff, and put the steps in writing. Then I guarantee the savings.</p>
+<ul class="herobullets"><li>✓ Built in Copilot, Gemini, Claude, or ChatGPT — tools you already own</li><li>✓ Staff trained, steps written, savings measured monthly</li><li>✓ $8,000 guaranteed in writing, or pro-rata refund</li></ul>
 <div class="herocta">
-<a class="btn" href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20—%20New%20Year%2C%20New%20You&body=Workflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20per%20week%20it%20takes%3A%0AOne%20evening%20time%20that%20works%3A">Reply CLAIM →</a>
-<p class="micro"><b>Fit checked before any deposit.</b><br>Three lines. Two minutes.</p>
+<a class="btn" href="mailto:matthew@angoraaiconsulting.com?subject=CLAIM%20—%20New%20Year%2C%20New%20You&body=Workflow%20that%20eats%20the%20most%20staff%20time%3A%0AHours%20per%20week%20it%20takes%3A%0AOne%20evening%20time%20that%20works%3A">Reply CLAIM — check my fit →</a>
+<p class="micro"><b>Fit checked before any deposit.</b><br>Three lines. Two minutes. One reply, from me. No spam.</p>
 </div>
+<p class="micro" style="margin-top:18px">⏳ Claim window closes in <b id="countdown" style="color:var(--gold)">—</b> · December 31, 11:59 p.m. Central</p>
 <div class="numbers">
 <div class="num hot"><div class="big">$2,000 <s>$4,000</s></div><p>New Year price. Claim by December 31.</p></div>
 <div class="num"><div class="big">$8,000</div><p>Measured labor savings guaranteed in 12 months.</p></div>
 <div class="num"><div class="big">$500</div><p>Refundable deposit holds your start. Nothing before fit.</p></div>
 <div class="num"><div class="big">4×</div><p>Return on the fee at guaranteed pace. $40,000 over five years if savings repeat.</p></div>
 </div>
+<div class="claimcard"><div class="claimhead"><span></span><span></span><span></span><b>New message</b></div>
+<div class="claimbody"><p><span>To:</span> matthew@angoraaiconsulting.com</p><p><span>Subject:</span> CLAIM — New Year, New You</p>
+<div class="claimlines"><p>Workflow that eats the most staff time: <em>proposal drafts</em></p><p>Hours per week it takes: <em>6</em></p><p>One evening time that works: <em>Tuesday 7 p.m.</em></p></div>
+<p class="claimnote">That is the entire application. I check the math and reply personally.</p></div></div>
 </div></header>
 
 <section id="math"><div class="wrap">
@@ -242,6 +254,9 @@ function calc(){
   const wks=2000/(h*r);
   document.getElementById('payback').textContent=wks<1?'under 1 week':Math.ceil(wks)+' weeks';
 }
+const end=new Date('2026-12-31T23:59:00-06:00');
+function tick(){const d=end-new Date();const el=document.getElementById('countdown');if(!el)return;if(d<=0){el.textContent='closed';return}const days=Math.floor(d/864e5),h=Math.floor(d/36e5)%24,m=Math.floor(d/6e4)%60;el.textContent=days+'d '+h+'h '+m+'m'}
+tick();setInterval(tick,60000);
 hrs.addEventListener('input',calc);rate.addEventListener('input',calc);calc();
 </script>
 </body>
