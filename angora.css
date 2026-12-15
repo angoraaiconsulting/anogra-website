@@ -254,3 +254,31 @@ nav.main a:not(.btn):hover:after{width:100%}
 .fl-sign p{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mut)}
 .fl-name{font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:600;color:var(--navy)}
 @media(max-width:820px){.founder-letter{padding:64px 0}.fl-grid{grid-template-columns:1fr;gap:30px}.fl-place{margin-top:14px;padding-top:14px}}
+
+/* Benchmark pass: single CTA, comparison, exhibit */
+.textlink{color:#dbe6f4;font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px;align-self:center}
+.textlink:hover{color:#fff}
+.cta-micro{margin-top:14px;font-size:13px;color:#aebdd2;letter-spacing:.02em}
+.cta-micro.light{display:inline-block;margin:0 0 0 14px}
+.final .textlink{color:#dbe6f4}
+.compare{background:#fff;border-block:1px solid var(--line)}
+.ctable{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.crow{display:grid;grid-template-columns:150px 1fr 1fr 1.2fr}
+.crow span{padding:18px 20px;font-size:15px;color:var(--mut);border-top:1px solid var(--line)}
+.crow span:first-child{font-weight:800;color:var(--navy)}
+.crow.chead span{background:var(--paper);border-top:0;font-weight:800;color:var(--navy);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.crow .hl{background:#f7f1e6;color:var(--navy);font-weight:700}
+.exhibit{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:64px;align-items:start}
+.exhibit h3{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3vw,36px);line-height:1.2;color:var(--navy);margin:14px 0}
+.exhibit p{color:var(--mut);line-height:1.7;font-size:16px}
+.qual{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.qual li{padding:14px 0;border-bottom:1px solid var(--line);color:var(--mut);font-size:15px}
+.qual b{color:var(--navy)}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:28px;box-shadow:0 24px 50px rgba(7,26,51,.08)}
+.sheet-t{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--goldd);margin-bottom:16px}
+.sheet table{width:100%;border-collapse:collapse}
+.sheet td{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mut)}
+.sheet td:last-child{text-align:right;font-weight:700;color:var(--navy)}
+.sheet tr.tot td{border-bottom:0;font-size:17px}
+.sheet .micro{margin-top:16px}
+@media(max-width:820px){.crow{grid-template-columns:92px 1fr 1fr 1.1fr}.crow span{padding:12px 10px;font-size:13px}.exhibit{grid-template-columns:1fr;gap:36px}.cta-micro.light{display:block;margin:12px 0 0}}
